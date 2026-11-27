@@ -1,22 +1,22 @@
 # Samuel Maia
 
-**Engenheiro de Dados Pleno na Avanade | Engenharia de Dados, Analytics Engineering e Governança**
+**Engenheiro de Dados Pleno na Avanade | Engenharia de Dados, Analytics Engineering e Governança de Dados**
 
 Estruturo pipelines e produtos analíticos com foco em qualidade, rastreabilidade e critérios claros de publicação. Minha trajetória combina entendimento de processos e negócio com Python, SQL, dbt, testes automatizados e arquitetura de dados.
 
-Atuo como **Engenheiro de Dados Pleno na Avanade desde outubro de 2026**. Os projetos apresentados neste perfil são iniciativas pessoais, independentes da empresa e de seus clientes.
+Atuo como **Engenheiro de Dados Pleno na Avanade desde outubro de 2026**. Uso este espaço para trocar experiências sobre decisões de engenharia e governança. Os projetos abaixo são iniciativas pessoais, independentes da Avanade e de seus clientes.
 
 [Portfólio](https://samuelmaia-analytics.github.io/samuelmaia-analytics/) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/) · [Currículo em PDF](https://samuelmaia-analytics.github.io/samuelmaia-analytics/assets/Samuel_Maia_Curriculo.pdf)
 
 ## Projetos em destaque
 
-### [Governed Analytics Platform](https://github.com/samuelmaia-analytics/Governed-Analytics-Platform)
+### [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public)
 
-Dados analíticos sem contratos e verificações podem chegar ao consumo executivo com inconsistências difíceis de rastrear. Desenvolvi uma plataforma demonstrativa em **Python, SQL, dbt e DuckDB** com camadas Bronze, Silver, Gold e Quarantine; contratos YAML, controles de qualidade e privacidade, lineage e **Publication Gate** com decisões explícitas de aprovação, revisão ou bloqueio. Integrei uma interface **Streamlit com visão executiva e navegação organizada**, uma API FastAPI com autenticação Bearer para endpoints sensíveis e um assistente RAG de governança com recuperação TF-IDF local e evidências citadas.
+Quando dados inconsistentes chegam a um painel executivo, rastrear a origem do problema exige mais do que revisar o indicador. Desenvolvi o GAP para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
 
-A validação **local de 13/11/2026** registrou **1.353 testes aprovados**, **92% de cobertura em `src + app`** e nenhuma falha. A modernização visual de 14/11/2026 recebeu correção de tipagem e teve CI, lint, segurança, política e workflow de deploy aprovados. As métricas de testes são históricas e não correspondem automaticamente à cobertura medida no CI.
+Na aplicação Streamlit, confirmei visualmente as páginas de referência Azure e AWS. Elas distinguem o fluxo implementado localmente das arquiteturas propostas. Os cinco checks de integração do repositório público passaram após o merge.
 
-[Explorar o código](https://github.com/samuelmaia-analytics/Governed-Analytics-Platform) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
+[Explorar o código](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
 
 ### [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse)
 
