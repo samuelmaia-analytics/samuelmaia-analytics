@@ -1,5 +1,7 @@
 # Portfólio — Samuel Maia
 
+[Site oficial do portfólio](https://www.samuelmaia-analytics.com.br/)
+
 O portfólio reúne projetos pessoais que demonstram engenharia de dados voltada à confiabilidade da informação. Os repositórios descrevem o problema tratado, as decisões técnicas, as evidências disponíveis e os limites entre execução local, demonstração e arquitetura proposta.
 
 ## Três projetos principais
