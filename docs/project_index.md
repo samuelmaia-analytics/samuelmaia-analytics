@@ -4,7 +4,7 @@
 
 | Projeto | Problema e solução | Evidência e limite |
 | --- | --- | --- |
-| [Governed Analytics Platform](https://github.com/samuelmaia-analytics/Governed-Analytics-Platform) | Publicação sem critérios claros; contratos, quality gates, lineage, Streamlit e API autenticada | 1.353 testes e 92% de cobertura em execução local de 13/11/2026; sem alegação de implantação corporativa |
+| [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) | Contratos, qualidade, linhagem e publicação controlada em pipeline local | Cinco checks pós-merge no repositório público e visualização confirmada das referências Azure e AWS no [Streamlit](https://governed-analytics-platform.streamlit.app/) |
 | [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse) | Integridade dos dados; pipeline PySpark/Delta e reconciliações | Seis datasets Silver, quatro tabelas Gold e 186 testes em execução local; nuvem não comprovada |
 | [Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes) | Visibilidade operacional; integração Pipefy e indicadores SLA/backlog | Demonstração com dados reais configurados ou de exemplo; sem ganhos percentuais declarados |
 
