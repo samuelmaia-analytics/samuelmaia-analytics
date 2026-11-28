@@ -2,7 +2,7 @@
 
 **Engenheiro de Dados Pleno na Avanade | Engenharia de Dados, Analytics Engineering e Governança de Dados**
 
-Estruturo pipelines e produtos analíticos com foco em qualidade, rastreabilidade e critérios claros de publicação. Minha trajetória combina entendimento de processos e negócio com Python, SQL, dbt, testes automatizados e arquitetura de dados.
+Estruturo pipelines e produtos analíticos para que equipes de negócio possam confiar nos indicadores e equipes técnicas consigam investigar sua origem. Minha formação em Administração e Ciência de Dados conecta o entendimento de processos às decisões de engenharia, qualidade e governança.
 
 Atuo como **Engenheiro de Dados Pleno na Avanade desde outubro de 2026**. Uso este espaço para trocar experiências sobre decisões de engenharia e governança. Os projetos abaixo são iniciativas pessoais, independentes da Avanade e de seus clientes.
 
@@ -14,7 +14,7 @@ Atuo como **Engenheiro de Dados Pleno na Avanade desde outubro de 2026**. Uso es
 
 Quando dados inconsistentes chegam a um painel executivo, rastrear a origem do problema exige mais do que revisar o indicador. Desenvolvi o GAP para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
 
-Na aplicação Streamlit, confirmei visualmente as páginas de referência Azure e AWS. Elas distinguem o fluxo implementado localmente das arquiteturas propostas. Os cinco checks de integração do repositório público passaram após o merge.
+A plataforma estabelece critérios explícitos para aprovar, revisar ou bloquear a publicação, com evidências que ajudam a investigar inconsistências antes do consumo. Na aplicação Streamlit, confirmei visualmente as referências Azure e AWS, que distinguem o fluxo local implementado das propostas de evolução. Os cinco checks da integração das páginas arquiteturais passaram após o merge.
 
 [Explorar o código](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
 
@@ -26,7 +26,7 @@ Pipelines de pedidos e produtos precisam preservar integridade entre ingestão e
 
 ### [Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes)
 
-Acompanhar workflows dispersos dificulta identificar atrasos, pendências sem responsável e prioridades. Desenvolvi uma aplicação com **Python, SQL, DuckDB e Streamlit**, integrada ao Pipefy via **API/GraphQL**, que consolida SLA, backlog, alertas e regras de criticidade. O projeto oferece demonstração com dados de exemplo quando a integração não está disponível, sem atribuir ganhos quantitativos não medidos.
+Acompanhar workflows dispersos dificulta identificar atrasos, pendências sem responsável e prioridades. Desenvolvi uma aplicação com **Python, SQL, DuckDB e Streamlit**, integrada ao Pipefy via **API/GraphQL**, que consolida SLA, backlog, alertas e regras de criticidade. A visão consolidada permite identificar demandas vencidas, sem responsável ou prioritárias em um único lugar. A demonstração pode usar dados de exemplo quando a integração não está disponível; ganhos de tempo não foram medidos.
 
 [Consultar o repositório](https://github.com/samuelmaia-analytics/central-automacao-operacoes) · [Abrir demonstração](https://central-automacao-operacoes.streamlit.app/)
 
