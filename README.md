@@ -14,7 +14,7 @@ Atuo na **Avanade como Analyst, Data Engineering (Engenheiro de Dados Pleno) des
 
 Quando dados inconsistentes chegam a um painel executivo, rastrear a origem do problema exige mais do que revisar o indicador. Desenvolvi o GAP para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
 
-A plataforma estabelece critérios explícitos para aprovar, revisar ou bloquear a publicação, com evidências que ajudam a investigar inconsistências antes do consumo. Na aplicação Streamlit, confirmei visualmente as referências Azure e AWS, que distinguem o fluxo local implementado das propostas de evolução. Os cinco checks da integração das páginas arquiteturais passaram após o merge.
+A plataforma registra decisões de publicação com critérios explícitos para aprovação, revisão ou bloqueio. Inclui API FastAPI e assistente RAG de governança. No Streamlit oficial, confirmei visualmente as arquiteturas de referência Azure e AWS, distinguindo o fluxo local implementado (AS-IS) das propostas em nuvem (TO-BE). A exibição autorizada verifica integridade SHA-256, autorização e revogação, com alternativa textual em caso de falha. Os cinco checks do repositório público passaram em 28/11/2026. O Publication Gate de dados permanece em **Needs Review**, sem liberação de dados ou artefatos restritos.
 
 [Explorar o código](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
 
