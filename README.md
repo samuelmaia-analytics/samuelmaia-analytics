@@ -1,10 +1,10 @@
 # Samuel Maia
 
-**Engenheiro de Dados Pleno na Avanade | Engenharia de Dados, Analytics Engineering e Governança de Dados**
+**Data Engineer | Analytics Engineering | Governança de Dados**
 
 Estruturo pipelines e produtos analíticos para que equipes de negócio possam confiar nos indicadores e equipes técnicas consigam investigar sua origem. Minha formação em Administração e Ciência de Dados conecta o entendimento de processos às decisões de engenharia, qualidade e governança.
 
-Atuo como **Engenheiro de Dados Pleno na Avanade desde outubro de 2026**. Uso este espaço para trocar experiências sobre decisões de engenharia e governança. Os projetos abaixo são iniciativas pessoais, independentes da Avanade e de seus clientes.
+Atuo na **Avanade como Analyst, Data Engineering (Engenheiro de Dados Pleno) desde outubro de 2026**. Meu desenvolvimento técnico inclui capacitações em Azure Databricks, Databricks AI/BI, Microsoft Fabric Real-Time Intelligence, GitHub Copilot e IA agêntica. Uso este espaço para trocar experiências sobre decisões de engenharia e governança. Os projetos abaixo são iniciativas pessoais, independentes da Avanade e de seus clientes.
 
 [Portfólio](https://www.samuelmaia-analytics.com.br/) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/) · [Currículo em PDF](https://samuelmaia-analytics.github.io/samuelmaia-analytics/assets/Samuel_Maia_Curriculo.pdf)
 

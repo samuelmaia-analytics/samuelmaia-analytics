@@ -1,6 +1,8 @@
 # Samuel Maia | Engenharia de Dados
 
-**Engenheiro de Dados Pleno na Avanade | Analytics Engineering**
+**Engenharia de Dados | Analytics Engineering**
+
+Atuo na Avanade como Analyst, Data Engineering (Engenheiro de Dados Pleno).
 
 Na [apresentação principal](README.md) descrevo os projetos pessoais e as respetivas evidências. O [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) reúne contratos, qualidade e publicação controlada. Na [aplicação Streamlit](https://governed-analytics-platform.streamlit.app/) podem ser consultadas as arquiteturas de referência Azure e AWS.
 
