@@ -2,15 +2,7 @@
 
 ## Recommended GitHub Bio
 
-Use a shorter and more senior bio than the current one.
-
-Recommended version:
-
-`Analytics Engineering | Revenue Analytics | BI, Data Quality, Governance, and decision-ready data products`
-
-Alternative version:
-
-`Senior Data Analyst / Analytics Engineer focused on revenue analytics, analytical systems, BI applications, and decision-ready data products`
+`Data Engineering | Analytics Engineering, Data Governance & Applied AI`
 
 ## Recommended Profile Priorities
 
@@ -20,14 +12,13 @@ Alternative version:
 - Keep LinkedIn visible.
 - Consider removing Instagram from the public professional profile if the goal is a more executive impression.
 
-## Recommended Pinned Order
+## Strategic Projects to Pin
 
-1. `revenue-intelligence-platform-suite`
-2. `Revenue-Intelligence-Platform-End-to-End-Analytics-ML-System`
-3. `churn-prediction`
-4. `Governed-Analytics-Platform`
-5. `amazon-sales-analysis`
-6. `samuelmaia-analytics`
+1. `governed-analytics-platform-public`
+2. `governed-ai-foundry`
+3. `azure-databricks-governed-lakehouse`
+
+Use the remaining slots for complementary projects in automation, cloud or data science.
 
 ## Description Patterns
 
@@ -35,7 +26,7 @@ Use descriptions that answer three questions fast:
 
 - What business problem is this about?
 - What kind of analytical system is it?
-- Why should a hiring manager care?
+- What can a technical reader verify?
 
 Pattern:
 
