@@ -2,7 +2,7 @@
 
 ## Posicionamento
 
-Samuel Maia atua como Engenheiro de Dados Pleno na Avanade. Seus projetos pessoais demonstram capacidade de construir e explicar produtos analíticos com contratos, qualidade, rastreabilidade e critérios de publicação. A experiência corporativa e os experimentos pessoais devem permanecer claramente separados.
+Samuel Maia atua como Analyst, Data Engineering na Avanade. Seus projetos pessoais demonstram capacidade de construir e explicar produtos analíticos com contratos, qualidade, rastreabilidade e critérios de publicação. A experiência corporativa e os experimentos pessoais devem permanecer claramente separados.
 
 ## Hierarquia pública
 

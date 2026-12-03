@@ -1,10 +1,10 @@
 # Samuel Maia
 
-**Engenheiro de Dados Pleno na Avanade | Engenharia de Dados, Analytics Engineering e Governança**
+**Engenharia de Dados | Analytics Engineering, Arquitetura, Governança e IA Aplicada**
 
 Estruturo pipelines e produtos analíticos com contratos, qualidade e rastreabilidade. Minha formação em Administração e Ciência de Dados conecta os processos de negócio às decisões de arquitetura, governança e IA aplicada.
 
-Atuo como **Engenheiro de Dados Pleno na Avanade desde outubro de 2026**. Uso este espaço para trocar experiências sobre decisões de engenharia e governança. Os projetos abaixo são iniciativas pessoais, independentes da Avanade e de seus clientes.
+Atuo como **Analyst, Data Engineering na Avanade desde outubro de 2026**. Uso este espaço para trocar experiências sobre decisões de engenharia e governança. Os projetos abaixo são iniciativas pessoais, independentes da Avanade e de seus clientes.
 
 [Portfólio](https://www.samuelmaia-analytics.com.br/) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/) · [Currículo em PDF](https://samuelmaia-analytics.github.io/samuelmaia-analytics/assets/Samuel_Maia_Curriculo.pdf)
 
@@ -20,13 +20,13 @@ Em um piloto privado, validei no Azure Foundry uma consulta sintética com Micro
 
 Desenvolvi o GAP para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
 
-O Streamlit demonstra os controles de governança e apresenta arquiteturas de referência Azure e AWS, identificadas como propostas de evolução. Os cinco checks da integração dessas páginas passaram após o merge. O Publication Gate de dados segue em `Needs Review`.
+O Streamlit demonstra os controles de governança e apresenta arquiteturas de referência Azure e AWS, identificadas como propostas de evolução. O Publication Gate de dados segue em `Needs Review`.
 
 [Explorar o código](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
 
 ### [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse)
 
-Pipelines de pedidos e produtos precisam preservar integridade entre ingestão e consumo. Implementei um Lakehouse com **PySpark, Delta Lake e Python**, camadas Raw/Bronze/Silver/Gold/Quarantine, schemas explícitos, reconciliações e controle de publicação. A execução local documentada produziu **seis datasets Silver e quatro tabelas Gold**, com **186 testes automatizados**. A arquitetura tem Azure Databricks como plataforma-alvo; a implantação em nuvem não está comprovada.
+Pipelines de pedidos e produtos precisam preservar integridade entre ingestão e consumo. Implementei um Lakehouse com **PySpark, Delta Lake e Python**, camadas Raw/Bronze/Silver/Gold/Quarantine, schemas explícitos, reconciliações e controle de publicação. A execução local documentada produziu **seis datasets Silver e quatro tabelas Gold**, com **186 testes automatizados**. A arquitetura tem Azure Databricks como plataforma-alvo, com implantação em nuvem como evolução futura.
 
 [Consultar a implementação e as evidências](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse)
 
@@ -44,9 +44,9 @@ Acompanhar workflows dispersos dificulta identificar atrasos, pendências sem re
 - **Qualidade e governança:** Data Contracts, Data Quality, lineage, validações, reconciliação, Publication Gate e controles de privacidade.
 - **Aplicações e automação:** Streamlit, FastAPI, Power BI, APIs REST/GraphQL, n8n.
 - **Ferramentas e cloud:** Azure Databricks, AWS, Git, GitHub Actions, pytest, Ruff e mypy.
-- **IA aplicada:** RAG com TF-IDF e citações verificáveis, MCP autenticado em loopback, Azure Foundry e versionamento de agentes no piloto privado.
+- **IA aplicada:** RAG com TF-IDF e citações verificáveis, MCP autenticado em loopback, Azure Foundry, Entra ID, versionamento de agentes e FinOps no piloto privado.
 
-As tecnologias estão distribuídas entre projetos distintos: **PySpark e Delta Lake são utilizados no Lakehouse, não no GAP**.
+Estudo Microsoft Fabric, com foco em Real-Time Intelligence.
 
 ## Formação
 
@@ -54,6 +54,10 @@ As tecnologias estão distribuídas entre projetos distintos: **PySpark e Delta 
 - Pós-graduação em Ciência de Dados — Gran Faculdade, 2026.
 - Bacharelado em Administração — FAEL, 2024.
 - AWS re/Start — Escola da Nuvem, 2026.
+
+## Professional overview
+
+I work at Avanade as Analyst, Data Engineering. My personal portfolio covers data architecture, analytics engineering, governance and applied AI. The GAP demonstrates governed analytics and publication controls. Governed AI Foundry offers an offline RAG demo and a separately validated private Azure Foundry pilot. The PySpark and Delta Lake project was validated locally and targets Azure Databricks. I am currently learning Microsoft Fabric.
 
 ## Outros projetos e contato
 

@@ -1,8 +1,8 @@
 # Samuel Maia | Engenharia de Dados
 
-**Engenheiro de Dados Pleno na Avanade | Analytics Engineering**
+**Analyst, Data Engineering na Avanade | Analytics Engineering**
 
-Na [apresentação principal](README.md) descrevo os projetos pessoais e as respetivas evidências. O [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) reúne contratos, qualidade e publicação controlada. Na [aplicação Streamlit](https://governed-analytics-platform.streamlit.app/) podem ser consultadas as arquiteturas de referência Azure e AWS.
+Na [apresentação principal](README.md) descrevo os projetos pessoais e as respetivas evidências. O [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) reúne contratos, qualidade e publicação controlada. Na [aplicação Streamlit](https://governed-analytics-platform.streamlit.app/) podem ser consultadas as arquiteturas de referência Azure e AWS. O [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry) tem uma demonstração offline e um piloto privado validado. O [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse) foi validado localmente.
 
 - [Portfólio](https://www.samuelmaia-analytics.com.br/)
 - [Currículo em PDF](docs/assets/Samuel_Maia_Curriculo.pdf)
