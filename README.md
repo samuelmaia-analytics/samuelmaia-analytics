@@ -1,8 +1,8 @@
 # Samuel Maia
 
-**Engenheiro de Dados Pleno na Avanade | Engenharia de Dados, Analytics Engineering e Governança de Dados**
+**Engenheiro de Dados Pleno na Avanade | Engenharia de Dados, Analytics Engineering e Governança**
 
-Estruturo pipelines e produtos analíticos para que equipes de negócio possam confiar nos indicadores e equipes técnicas consigam investigar sua origem. Minha formação em Administração e Ciência de Dados conecta o entendimento de processos às decisões de engenharia, qualidade e governança.
+Estruturo pipelines e produtos analíticos com contratos, qualidade e rastreabilidade. Minha formação em Administração e Ciência de Dados conecta os processos de negócio às decisões de arquitetura, governança e IA aplicada.
 
 Atuo como **Engenheiro de Dados Pleno na Avanade desde outubro de 2026**. Uso este espaço para trocar experiências sobre decisões de engenharia e governança. Os projetos abaixo são iniciativas pessoais, independentes da Avanade e de seus clientes.
 
@@ -10,11 +10,17 @@ Atuo como **Engenheiro de Dados Pleno na Avanade desde outubro de 2026**. Uso es
 
 ## Projetos em destaque
 
+### [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry)
+
+Implementei uma demonstração pública de RAG local com contrato sintético, citações verificáveis por fonte e hash, e MCP de leitura autenticado em loopback. A demonstração funciona offline após a instalação e se abstém quando falta evidência.
+
+Em um piloto privado, validei no Azure Foundry uma consulta sintética com Microsoft Entra ID, agente versionado e controles persistentes de FinOps. O Publication Gate decide sobre publicação independentemente das respostas do assistente.
+
 ### [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public)
 
-Quando dados inconsistentes chegam a um painel executivo, rastrear a origem do problema exige mais do que revisar o indicador. Desenvolvi o GAP para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
+Desenvolvi o GAP para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
 
-A plataforma estabelece critérios explícitos para aprovar, revisar ou bloquear a publicação, com evidências que ajudam a investigar inconsistências antes do consumo. Na aplicação Streamlit, confirmei visualmente as referências Azure e AWS, que distinguem o fluxo local implementado das propostas de evolução. Os cinco checks da integração das páginas arquiteturais passaram após o merge.
+O Streamlit demonstra os controles de governança e apresenta arquiteturas de referência Azure e AWS, identificadas como propostas de evolução. Os cinco checks da integração dessas páginas passaram após o merge. O Publication Gate de dados segue em `Needs Review`.
 
 [Explorar o código](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
 
@@ -23,6 +29,8 @@ A plataforma estabelece critérios explícitos para aprovar, revisar ou bloquear
 Pipelines de pedidos e produtos precisam preservar integridade entre ingestão e consumo. Implementei um Lakehouse com **PySpark, Delta Lake e Python**, camadas Raw/Bronze/Silver/Gold/Quarantine, schemas explícitos, reconciliações e controle de publicação. A execução local documentada produziu **seis datasets Silver e quatro tabelas Gold**, com **186 testes automatizados**. A arquitetura tem Azure Databricks como plataforma-alvo; a implantação em nuvem não está comprovada.
 
 [Consultar a implementação e as evidências](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse)
+
+## Projeto complementar
 
 ### [Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes)
 
@@ -36,7 +44,7 @@ Acompanhar workflows dispersos dificulta identificar atrasos, pendências sem re
 - **Qualidade e governança:** Data Contracts, Data Quality, lineage, validações, reconciliação, Publication Gate e controles de privacidade.
 - **Aplicações e automação:** Streamlit, FastAPI, Power BI, APIs REST/GraphQL, n8n.
 - **Ferramentas e cloud:** Azure Databricks, AWS, Git, GitHub Actions, pytest, Ruff e mypy.
-- **IA aplicada:** assistente RAG com TF-IDF local, citações e integração opcional à OpenAI mediante consentimento.
+- **IA aplicada:** RAG com TF-IDF e citações verificáveis, MCP autenticado em loopback, Azure Foundry e versionamento de agentes no piloto privado.
 
 As tecnologias estão distribuídas entre projetos distintos: **PySpark e Delta Lake são utilizados no Lakehouse, não no GAP**.
 
