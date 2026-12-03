@@ -14,7 +14,7 @@ Atuo como **Analyst, Data Engineering na Avanade desde outubro de 2026**. Uso es
 
 Implementei uma demonstração pública de RAG local com contrato sintético, citações verificáveis por fonte e hash, e MCP de leitura autenticado em loopback. A demonstração funciona offline após a instalação e se abstém quando falta evidência.
 
-Em um piloto privado, validei no Azure Foundry uma consulta sintética com Microsoft Entra ID, agente versionado e controles persistentes de FinOps. O Publication Gate decide sobre publicação independentemente das respostas do assistente.
+Validei a integração com Azure Foundry em um piloto privado, com um agente versionado e autenticação via Microsoft Entra ID. Os controles persistentes de FinOps foram validados localmente. O Publication Gate decide sobre publicação independentemente das respostas do assistente.
 
 ### [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public)
 
@@ -44,7 +44,7 @@ Acompanhar workflows dispersos dificulta identificar atrasos, pendências sem re
 - **Qualidade e governança:** Data Contracts, Data Quality, lineage, validações, reconciliação, Publication Gate e controles de privacidade.
 - **Aplicações e automação:** Streamlit, FastAPI, Power BI, APIs REST/GraphQL, n8n.
 - **Ferramentas e cloud:** Azure Databricks, AWS, Git, GitHub Actions, pytest, Ruff e mypy.
-- **IA aplicada:** RAG com TF-IDF e citações verificáveis, MCP autenticado em loopback, Azure Foundry, Entra ID, versionamento de agentes e FinOps no piloto privado.
+- **IA aplicada:** RAG com TF-IDF e citações verificáveis, MCP autenticado em loopback, Azure Foundry com Entra ID e agente versionado no piloto privado, além de controles persistentes de FinOps validados localmente.
 
 Estudo Microsoft Fabric, com foco em Real-Time Intelligence.
 
@@ -57,7 +57,7 @@ Estudo Microsoft Fabric, com foco em Real-Time Intelligence.
 
 ## Professional overview
 
-I work at Avanade as Analyst, Data Engineering. My personal portfolio covers data architecture, analytics engineering, governance and applied AI. The GAP demonstrates governed analytics and publication controls. Governed AI Foundry offers an offline RAG demo and a separately validated private Azure Foundry pilot. The PySpark and Delta Lake project was validated locally and targets Azure Databricks. I am currently learning Microsoft Fabric.
+I work at Avanade as Analyst, Data Engineering. My personal portfolio covers data architecture, analytics engineering, governance and applied AI. The GAP demonstrates governed analytics and publication controls. Governed AI Foundry offers an offline RAG demo with synthetic data, verifiable citations and authenticated read-only MCP on loopback. I validated the Azure Foundry integration in a private pilot with a versioned agent and Microsoft Entra ID authentication. Persistent FinOps controls were validated locally, and the Publication Gate operates independently of assistant responses. The PySpark and Delta Lake project was validated locally and targets Azure Databricks. I am currently learning Microsoft Fabric.
 
 ## Outros projetos e contato
 
