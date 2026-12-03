@@ -4,12 +4,13 @@
 
 | Projeto | Problema e solução | Evidência e limite |
 | --- | --- | --- |
-| [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) | Contratos, qualidade, linhagem e publicação controlada em pipeline local | Cinco checks pós-merge no repositório público e visualização confirmada das referências Azure e AWS no [Streamlit](https://governed-analytics-platform.streamlit.app/) |
+| [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · projeto principal | Contratos, qualidade, linhagem e publicação controlada em pipeline local | Cinco checks pós-merge no repositório público e visualização confirmada das referências Azure e AWS no [Streamlit](https://governed-analytics-platform.streamlit.app/) |
+| [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry) | IA aplicada com RAG local e citações verificáveis | Demonstração offline com dados sintéticos e integração com Azure Foundry validada em piloto privado |
 | [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse) | Integridade dos dados; pipeline PySpark/Delta e reconciliações | Seis datasets Silver, quatro tabelas Gold e 186 testes em execução local; nuvem não comprovada |
-| [Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes) | Visibilidade operacional; integração Pipefy e indicadores SLA/backlog | Demonstração com dados reais configurados ou de exemplo; sem ganhos percentuais declarados |
 
 ## Complementares
 
+- [Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes) — Visibilidade operacional; integração Pipefy e indicadores SLA/backlog. Demonstração com dados reais configurados ou de exemplo; sem ganhos percentuais declarados
 - [AWS Serverless Access Counter](https://github.com/samuelmaia-analytics/aws-serverless-access-counter): participação em projeto AWS re/Start; arquitetura e limitações de implantação documentadas.
 - [Churn Prediction](https://github.com/samuelmaia-analytics/churn-prediction): preparação de features, inferência e monitoramento de drift.
 - [Revenue Intelligence Platform Suite](https://github.com/samuelmaia-analytics/revenue-intelligence-platform-suite): camada semântica, métricas governadas e observabilidade.
