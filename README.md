@@ -10,19 +10,19 @@ Atuo como **Analyst, Data Engineering na Avanade desde outubro de 2026**. Uso es
 
 ## Projetos em destaque
 
+### [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public)
+
+O GAP é o projeto principal do meu portfólio. Desenvolvi a plataforma para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
+
+O Streamlit demonstra os controles de governança e apresenta arquiteturas de referência Azure e AWS, identificadas como propostas de evolução. O Publication Gate de dados segue em `Needs Review`.
+
+[Explorar o código](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
+
 ### [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry)
 
 Implementei uma demonstração pública de RAG local com contrato sintético, citações verificáveis por fonte e hash, e MCP de leitura autenticado em loopback. A demonstração funciona offline após a instalação e se abstém quando falta evidência.
 
 Validei a integração com Azure Foundry em um piloto privado, com um agente versionado e autenticação via Microsoft Entra ID. Os controles persistentes de FinOps foram validados localmente. O Publication Gate decide sobre publicação independentemente das respostas do assistente.
-
-### [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public)
-
-Desenvolvi o GAP para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
-
-O Streamlit demonstra os controles de governança e apresenta arquiteturas de referência Azure e AWS, identificadas como propostas de evolução. O Publication Gate de dados segue em `Needs Review`.
-
-[Explorar o código](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
 
 ### [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse)
 
@@ -57,7 +57,7 @@ Estudo Microsoft Fabric, com foco em Real-Time Intelligence.
 
 ## Professional overview
 
-I work at Avanade as Analyst, Data Engineering. My personal portfolio covers data architecture, analytics engineering, governance and applied AI. The GAP demonstrates governed analytics and publication controls. Governed AI Foundry offers an offline RAG demo with synthetic data, verifiable citations and authenticated read-only MCP on loopback. I validated the Azure Foundry integration in a private pilot with a versioned agent and Microsoft Entra ID authentication. Persistent FinOps controls were validated locally, and the Publication Gate operates independently of assistant responses. The PySpark and Delta Lake project was validated locally and targets Azure Databricks. I am currently learning Microsoft Fabric.
+I work at Avanade as Analyst, Data Engineering. My personal portfolio covers data architecture, analytics engineering, governance and applied AI. My flagship project, Governed Analytics Platform (GAP), demonstrates governed analytics and publication controls. Governed AI Foundry offers an offline RAG demo with synthetic data, verifiable citations and authenticated read-only MCP on loopback. I validated the Azure Foundry integration in a private pilot with a versioned agent and Microsoft Entra ID authentication. Persistent FinOps controls were validated locally, and the Publication Gate operates independently of assistant responses. The PySpark and Delta Lake project was validated locally and targets Azure Databricks. I am currently learning Microsoft Fabric.
 
 ## Outros projetos e contato
 

@@ -7,10 +7,9 @@ Samuel Maia atua como Analyst, Data Engineering na Avanade. Seus projetos pessoa
 ## Hierarquia pública
 
 1. **Governed Analytics Platform:** projeto principal; demonstra governança e publicação controlada com evidências de validação local.
-2. **Azure Databricks Governed Lakehouse:** especialização complementar em PySpark, Delta Lake e processamento por camadas; execução local comprovada, nuvem como alvo.
-3. **Central de Automação e Operações:** integração de APIs e acompanhamento operacional.
-
-Os demais projetos apoiam essa narrativa, sem competir por destaque com os três principais.
+2. **Governed AI Foundry** — projeto estratégico de IA aplicada, com demonstração offline e integração validada em piloto privado.
+3. **Azure Databricks Governed Lakehouse** — projeto estratégico de Engenharia de Dados, com especialização em PySpark, Delta Lake e processamento por camadas; execução local comprovada, nuvem como alvo.
+A Central de Automação e Operações, AWS Serverless Access Counter e Revenue Intelligence Platform Suite complementam os destaques.
 
 ## Regras de apresentação
 

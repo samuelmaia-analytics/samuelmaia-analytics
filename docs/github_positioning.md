@@ -17,8 +17,11 @@
 1. `governed-analytics-platform-public`
 2. `governed-ai-foundry`
 3. `azure-databricks-governed-lakehouse`
+4. `central-automacao-operacoes`
+5. `aws-serverless-access-counter`
+6. `revenue-intelligence-platform-suite`
 
-Use the remaining slots for complementary projects in automation, cloud or data science.
+Governed Analytics Platform is the flagship project. Foundry highlights applied AI, and Lakehouse highlights data engineering.
 
 ## Description Patterns
 
