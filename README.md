@@ -1,32 +1,30 @@
 # Samuel Maia
 
-**Engenharia de Dados | Analytics Engineering | Cloud Architecture | Data Governance | DevSecOps | IA Aplicada**
+**Engenheiro de Dados | Python, SQL, PySpark, dbt e Azure | Lakehouse, Governança e Qualidade de Dados | Cloud, CI/CD e DevSecOps | Azure AI Foundry e IA Aplicada**
 
-Estruturo pipelines e produtos analíticos com contratos, qualidade e rastreabilidade. Minha formação em Administração e Ciência de Dados conecta os processos de negócio às decisões de arquitetura, governança e IA aplicada.
+Atuo com Engenharia de Dados na Avanade (Analyst, Data Engineering), com foco em plataformas confiáveis, seguras e rastreáveis, da ingestão à publicação. Nos projetos pessoais, transformo problemas de qualidade, governança e IA em soluções com evidências verificáveis.
+
+Sou graduado em Administração, pós-graduado em Ciência de Dados e em Inovação e Transformação Digital. Curso duas pós-graduações lato sensu na Gran Cursos, em Inteligência Artificial e Arquitetura e Projetos de Cloud Computing.
 
 Atuo como **Analyst, Data Engineering na Avanade desde outubro de 2026**. Uso este espaço para trocar experiências sobre decisões de engenharia e governança. Os projetos abaixo são iniciativas pessoais, independentes da Avanade e de seus clientes.
 
-[Portfólio](https://www.samuelmaia-analytics.com.br/) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/) · [Currículo em PDF](https://samuelmaia-analytics.github.io/samuelmaia-analytics/assets/Samuel_Maia_Curriculo.pdf)
+[Portfólio](https://www.samuelmaia-analytics.com.br/) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/) · [Currículo em PDF](https://www.samuelmaia-analytics.com.br/assets/Samuel_Maia_Curriculo.pdf)
 
 ## Projetos em destaque
 
 ### [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public)
 
-O GAP é o projeto principal do meu portfólio. Desenvolvi a plataforma para verificar contratos, qualidade e privacidade durante o processamento e registrar a decisão de publicação antes do consumo. O pipeline local usa Python, SQL, dbt e DuckDB.
-
-O Streamlit demonstra os controles de governança e apresenta arquiteturas de referência Azure e AWS, identificadas como propostas de evolução. Na edição de origem, implementei promoção governada de releases com GitHub Apps, Rulesets, Actions, SHA-256, Ed25519 e revogação de credenciais temporárias. A última promoção foi confirmada no GitHub; o aceite funcional hospedado permanece pendente. O Publication Gate de dados segue em `Needs Review`.
+Dados inconsistentes ou sem autorização podem comprometer decisões analíticas. Desenvolvi o GAP com Python, SQL, dbt, DuckDB, Streamlit e FastAPI, integrando contratos, qualidade, linhagem, privacidade e Publication Gate. A plataforma registra decisões auditáveis antes do consumo. Na edição de origem, implementei promoção governada de releases com GitHub Actions, GitHub Apps, Rulesets, Gitleaks, SHA-256, Ed25519 e revogação de credenciais temporárias. A promoção mais recente foi confirmada no GitHub, com aceite hospedado pendente. O Gate de dados permanece em `Needs Review`; as arquiteturas Azure e AWS são referências de evolução.
 
 [Explorar o código](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) · [Abrir Streamlit](https://governed-analytics-platform.streamlit.app/)
 
 ### [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry)
 
-Implementei uma demonstração pública de RAG local com contrato sintético, citações verificáveis por fonte e hash, e MCP de leitura autenticado em loopback. A demonstração funciona offline após a instalação e se abstém quando falta evidência.
-
-Validei em piloto privado o Azure AI Foundry (Microsoft Foundry), deployment GPT-4.1 Mini, Responses API e agentes versionados, com Microsoft Entra ID e Azure RBAC, sem autenticação por chaves locais. Os controles locais de FinOps incluem orçamento persistente, limites de tokens, idempotência, registro de consumo e fallback. A inferência externa permanece desabilitada na demonstração pública. O Publication Gate decide sobre publicação independentemente das respostas do assistente.
+Para reduzir respostas de IA sem evidência e preservar o controle de acesso e consumo, desenvolvi RAG com TF-IDF, citações verificáveis, abstenção e MCP autenticado de leitura em loopback. Validei um piloto privado com Azure AI Foundry (Microsoft Foundry), GPT-4.1 Mini, Responses API, agentes versionados, Microsoft Entra ID e Azure RBAC, sem chaves locais. A demonstração pública recupera evidências sintéticas offline, sem inferência externa; o piloto confirmou a integração autenticada. Orçamento persistente, limites de tokens, idempotência e fallback foram validados localmente, sem transferir decisões do Publication Gate à IA.
 
 ### [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse)
 
-Pipelines de pedidos e produtos precisam preservar integridade entre ingestão e consumo. Implementei um Lakehouse com **PySpark, Delta Lake e Python**, camadas Raw/Bronze/Silver/Gold/Quarantine, schemas explícitos, reconciliações e controle de publicação. A execução local documentada produziu **seis datasets Silver e quatro tabelas Gold**, com **186 testes automatizados**. A arquitetura tem Azure Databricks como plataforma-alvo, com implantação em nuvem como evolução futura.
+Para evitar distorções entre ingestão e consumo, implementei um Lakehouse com Python, PySpark, Delta Lake, camadas Raw/Bronze/Silver/Gold/Quarantine, schemas explícitos e Publication Gate. A execução local validou seis datasets Silver, quatro tabelas Gold e 33.819.106 ocorrências de produtos em pedidos, sem perdas ou multiplicações nas reconciliações Gold documentadas. Foram 186 testes aprovados na validação histórica e 192 testes sintéticos na revisão posterior de governança, sem reexecutar os dados reais. Azure Databricks é a plataforma-alvo; a implantação em nuvem não foi comprovada.
 
 [Consultar a implementação e as evidências](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse)
 
