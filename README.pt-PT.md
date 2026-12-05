@@ -1,14 +1,17 @@
-# Samuel Maia | Engenharia de Dados
+# Samuel Maia — Engenharia de Dados
 
-**Analyst, Data Engineering na Avanade | Analytics Engineering | Cloud Architecture | Data Governance | DevSecOps | IA Aplicada**
+**Engenheiro de Dados | Python, SQL, PySpark, dbt e Azure | Lakehouse, Governação e Qualidade de Dados | Cloud, CI/CD e DevSecOps | Azure AI Foundry e IA Aplicada**
 
-Na [apresentação principal](README.md) descrevo os projetos pessoais e as respetivas evidências. O [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public) é o meu projeto principal e reúne contratos, qualidade e publicação controlada. Na [aplicação Streamlit](https://governed-analytics-platform.streamlit.app/) podem ser consultadas as arquiteturas de referência Azure e AWS. O [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry) tem uma demonstração offline com dados sintéticos. Validei Azure AI Foundry, GPT-4.1 Mini, Responses API e agentes versionados num piloto privado com Microsoft Entra ID e RBAC. Os controlos FinOps foram validados localmente. O GAP de origem inclui promoção governada com GitHub Apps, Rulesets, Actions, SHA-256 e Ed25519. O [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse) foi validado localmente.
+Atuo com Engenharia de Dados na Avanade (Analyst, Data Engineering), com foco em plataformas confiáveis, seguras e rastreáveis, da ingestão à publicação. Nos projetos pessoais, transformo problemas de qualidade, governação e IA em soluções com evidências verificáveis.
 
-- [Portfólio](https://www.samuelmaia-analytics.com.br/)
-- [Currículo em PDF](docs/assets/Samuel_Maia_Curriculo.pdf)
-- [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/)
+Sou graduado em Administração, pós-graduado em Ciência de Dados e em Inovação e Transformação Digital. Curso duas pós-graduações lato sensu na Gran Cursos, em Inteligência Artificial e Arquitetura e Projetos de Cloud Computing.
 
-## Formação em curso
+## Projetos pessoais
 
-- Pós-graduação lato sensu em Inteligência Artificial — Gran Cursos, em curso.
-- Pós-graduação lato sensu em Arquitetura e Projetos de Cloud Computing — Gran Cursos, em curso.
+- [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public): Dados inconsistentes ou sem autorização podem comprometer decisões analíticas. Desenvolvi o GAP com Python, SQL, dbt, DuckDB, Streamlit e FastAPI, integrando contratos, qualidade, linhagem, privacidade e Publication Gate. A plataforma registra decisões auditáveis antes do consumo. Na edição de origem, implementei promoção governada de releases com GitHub Actions, GitHub Apps, Rulesets, Gitleaks, SHA-256, Ed25519 e revogação de credenciais temporárias. A promoção mais recente foi confirmada no GitHub, com aceite hospedado pendente. O Gate de dados permanece em `Needs Review`; as arquiteturas Azure e AWS são referências de evolução.
+- [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry): Para reduzir respostas de IA sem evidência e preservar o controlo de acesso e consumo, desenvolvi RAG com TF-IDF, citações verificáveis, abstenção e MCP autenticado de leitura em loopback. Validei um piloto privado com Azure AI Foundry (Microsoft Foundry), GPT-4.1 Mini, Responses API, agentes versionados, Microsoft Entra ID e Azure RBAC, sem chaves locais. A demonstração pública recupera evidências sintéticas offline, sem inferência externa; o piloto confirmou a integração autenticada. Orçamento persistente, limites de tokens, idempotência e fallback foram validados localmente, sem transferir decisões do Publication Gate à IA.
+- [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse): Para evitar distorções entre ingestão e consumo, implementei um Lakehouse com Python, PySpark, Delta Lake, camadas Raw/Bronze/Silver/Gold/Quarantine, schemas explícitos e Publication Gate. A execução local validou seis datasets Silver, quatro tabelas Gold e 33.819.106 ocorrências de produtos em pedidos, sem perdas ou multiplicações nas reconciliações Gold documentadas. Foram 186 testes aprovados na validação histórica e 192 testes sintéticos na revisão posterior de governação, sem reexecutar os dados reais. Azure Databricks é a plataforma-alvo; a implantação em nuvem não foi comprovada.
+
+A [Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes) complementa o portfólio com monitoramento de SLA, backlog e alertas. Os projetos são pessoais, independentes da Avanade e dos seus clientes.
+
+[Perfil completo](README.md) · [Portfólio](https://www.samuelmaia-analytics.com.br/) · [Currículo](https://www.samuelmaia-analytics.com.br/assets/Samuel_Maia_Curriculo.pdf) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/)
