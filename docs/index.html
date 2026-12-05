@@ -39,9 +39,9 @@
             <span class="status-dot"></span>
             <span>Avanade · Analyst, Data Engineering</span>
           </div>
-          <p class="eyebrow">Data Engineering · Analytics Engineering · Cloud Architecture · Data Governance · DevSecOps · Applied AI</p>
+          <p class="eyebrow">Engenharia de Dados · Engenharia Analítica · Arquitetura em Nuvem · Governança de Dados · DevSecOps · IA Aplicada</p>
           <h1>Engenharia de Dados com governança e IA aplicada.</h1>
-          <p class="hero-copy">Atuo como Analyst, Data Engineering na Avanade. Estruturo pipelines e produtos analíticos com foco na confiabilidade dos indicadores e na rastreabilidade da informação. Neste portfólio apresento decisões de arquitetura, modelagem e qualidade aplicadas em projetos pessoais.</p>
+          <p class="hero-copy">Atuo com Engenharia de Dados na Avanade (Analyst, Data Engineering), com foco em plataformas confiáveis, seguras e rastreáveis, da ingestão à publicação. Nos projetos pessoais, transformo problemas de qualidade, governança e IA em soluções com evidências verificáveis.</p>
 
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projetos">Ver projetos</a>
@@ -126,8 +126,8 @@
           <div class="project-body">
             <div class="project-meta">Python · SQL · dbt · DuckDB · Data Contracts · Data Quality</div>
             <h3>Governed Analytics Platform | 2026</h3>
-            <p>Dados inconsistentes em relatórios executivos são difíceis de rastrear. Desenvolvi um pipeline local em Python, SQL, dbt e DuckDB que verifica contratos, qualidade e privacidade e registra a decisão de publicação.</p>
-            <p class="project-result">O Streamlit apresenta os controles locais e referências Azure e AWS. Na edição de origem, implementei promoção governada de releases com GitHub Apps, Rulesets, Actions, SHA-256, Ed25519 e revogação de credenciais temporárias. A última promoção foi confirmada no GitHub; o aceite funcional hospedado permanece pendente. O Publication Gate de dados segue em <strong>Needs Review</strong>.</p>
+            <p>Dados inconsistentes ou sem autorização comprometem decisões analíticas. Desenvolvi uma plataforma com Python, SQL, dbt, DuckDB, Streamlit e FastAPI que integra contratos, qualidade, linhagem, privacidade e Publication Gate.</p>
+            <p class="project-result">A plataforma registra decisões auditáveis. Na edição de origem, implementei promoção governada com GitHub Apps, Rulesets, Actions, SHA-256, Ed25519 e revogação. A última promoção foi confirmada no GitHub; o aceite hospedado segue pendente. O Gate de dados permanece em <strong>Needs Review</strong>. Azure e AWS são arquiteturas de referência.</p>
             <div class="card-actions">
               <a href="https://governed-analytics-platform.streamlit.app/" target="_blank" rel="noreferrer">Ver aplicação</a>
               <a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public" target="_blank" rel="noreferrer">GitHub</a>
@@ -140,8 +140,8 @@
             <div class="project-body">
               <div class="project-meta">Azure AI Foundry · GPT-4.1 Mini · Agents · Responses API · RAG · MCP</div>
               <h3>Governed AI Foundry | 2026</h3>
-              <p>A <strong>demonstração pública offline</strong> recupera trechos de um contrato sintético, verifica citações e se abstém quando falta evidência. O MCP de leitura exige autenticação e funciona em loopback.</p>
-              <p class="project-result">Validei em piloto privado o Azure AI Foundry (Microsoft Foundry), deployment GPT-4.1 Mini, Responses API e agentes versionados, com Microsoft Entra ID e Azure RBAC, sem autenticação por chaves locais. Os controles locais de FinOps incluem orçamento persistente, limites de tokens, idempotência, registro de consumo e fallback. A inferência externa permanece desabilitada na demonstração pública. O Publication Gate decide sobre publicação independentemente das respostas do assistente.</p>
+              <p>Para evitar respostas sem evidência e preservar o controle de acesso e consumo, desenvolvi RAG com TF-IDF, citações, abstenção e MCP autenticado de leitura. Validei um piloto privado com Azure AI Foundry, GPT-4.1 Mini, Responses API, agentes versionados, Entra ID e RBAC.</p>
+              <p class="project-result">A <strong>demonstração pública offline</strong> recupera evidências sintéticas sem inferência externa; o piloto confirmou a integração autenticada. Orçamento persistente, limites de tokens, idempotência e fallback foram validados localmente. O assistente não decide sobre publicação.</p>
               <div class="card-actions">
                 <a href="https://github.com/samuelmaia-analytics/governed-ai-foundry" target="_blank" rel="noreferrer">Ver demonstração offline</a>
               </div>
@@ -153,7 +153,7 @@
               <div class="project-meta">Databricks · PySpark · Delta Lake · Publication Gate</div>
               <h3>Azure Databricks Governed Lakehouse | 2026</h3>
               <p>Dados de pedidos e produtos exigem verificações de integridade antes de chegarem ao consumo. Desenvolvi um Lakehouse em Python, <strong>PySpark e Delta Lake</strong> com camadas Raw/Bronze/Silver/Gold/Quarantine, schemas explícitos, reconciliações e Publication Gate.</p>
-              <p class="project-result">A execução local documentada produziu <strong>seis datasets Silver e quatro tabelas Gold</strong>, com <strong>186 testes automatizados</strong>. A execução em Azure Databricks permanece prevista, sem implantação em nuvem comprovada.</p>
+              <p class="project-result">A execução local validou <strong>seis datasets Silver, quatro tabelas Gold e 33.819.106 ocorrências de produtos em pedidos</strong>, sem perdas ou multiplicações nas reconciliações Gold. Foram 186 testes na validação histórica e 192 testes sintéticos na revisão posterior. Azure Databricks permanece plataforma-alvo.</p>
               <div class="card-actions">
                 <a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse" target="_blank" rel="noreferrer">GitHub</a>
               </div>

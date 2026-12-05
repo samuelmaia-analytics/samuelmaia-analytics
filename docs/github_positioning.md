@@ -2,7 +2,7 @@
 
 ## Recommended GitHub Bio
 
-`Data Engineering | Analytics Engineering, Data Governance & Applied AI`
+`Engenharia de Dados | Engenharia Analítica | Arquitetura em Nuvem | Governança de Dados | DevSecOps | IA Aplicada`
 
 ## Recommended Profile Priorities
 
