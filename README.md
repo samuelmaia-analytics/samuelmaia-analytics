@@ -1,6 +1,6 @@
 # Samuel Maia
 
-**Engenharia de Dados | Analytics Engineering, Cloud, Governança, DevSecOps e IA Aplicada**
+**Engenharia de Dados | Analytics Engineering | Cloud Architecture | Data Governance | DevSecOps | IA Aplicada**
 
 Estruturo pipelines e produtos analíticos com contratos, qualidade e rastreabilidade. Minha formação em Administração e Ciência de Dados conecta os processos de negócio às decisões de arquitetura, governança e IA aplicada.
 
@@ -50,12 +50,16 @@ Estudo Microsoft Fabric, com foco em Real-Time Intelligence.
 
 ## Formação
 
+- Pós-graduação lato sensu em Inteligência Artificial — Gran Cursos, em andamento.
+- Pós-graduação lato sensu em Arquitetura e Projetos de Cloud Computing — Gran Cursos, em andamento.
 - Pós-graduação em Inovação e Transformação Digital — Gran Faculdade, 2026.
 - Pós-graduação em Ciência de Dados — Gran Faculdade, 2026.
 - Bacharelado em Administração — FAEL, 2024.
 - AWS re/Start — Escola da Nuvem, 2026.
 
 ## Professional overview
+
+I am currently pursuing two lato sensu postgraduate programs at Gran Cursos, in Artificial Intelligence and Cloud Computing Architecture and Projects.
 
 I work at Avanade as Analyst, Data Engineering. My personal portfolio covers data architecture, analytics engineering, governance and applied AI. My flagship project, Governed Analytics Platform (GAP), demonstrates governed analytics and publication controls. Governed AI Foundry offers an offline RAG demo with synthetic data, verifiable citations and authenticated read-only MCP on loopback. I validated Azure AI Foundry (Microsoft Foundry), GPT-4.1 Mini, Responses API and versioned agents in a private pilot using Microsoft Entra ID and Azure RBAC. The source project implements governed releases using GitHub Apps, Rulesets, Actions, SHA-256 manifests, Ed25519 signatures and token revocation. External inference is disabled in the public demo. Persistent FinOps controls were validated locally, and the Publication Gate operates independently of assistant responses. The PySpark and Delta Lake project was validated locally and targets Azure Databricks. I am currently learning Microsoft Fabric.
 
