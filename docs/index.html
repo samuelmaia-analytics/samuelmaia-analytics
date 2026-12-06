@@ -41,7 +41,7 @@
           </div>
           <p class="eyebrow">Data Engineer | Analytics Engineering at Avanade | Cloud &amp; Lakehouse | Data Governance | Applied AI</p>
           <h1>Engenharia de Dados com governança e IA aplicada.</h1>
-          <p class="hero-copy">Atuo com Engenharia de Dados na Avanade (Analyst, Data Engineering), com foco em plataformas confiáveis, seguras e rastreáveis, da ingestão à publicação. Nos projetos pessoais, transformo problemas de qualidade, governança e IA em soluções com evidências verificáveis.</p>
+          <p class="hero-copy">Atuo com Engenharia de Dados na Avanade, conectando tecnologia, operações e negócio. Nos meus projetos pessoais, exploro como tornar os dados mais confiáveis, rastreáveis e seguros para consumo, além de aplicar IA de forma responsável.</p>
 
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projetos">Ver projetos</a>
@@ -126,8 +126,8 @@
           <div class="project-body">
             <div class="project-meta">Python · SQL · dbt · DuckDB · Data Contracts · Data Quality</div>
             <h3>Governed Analytics Platform | 2026</h3>
-            <p>Dados inconsistentes ou sem autorização comprometem decisões analíticas. Desenvolvi uma plataforma com Python, SQL, dbt, DuckDB, Streamlit e FastAPI que integra contratos, qualidade, linhagem, privacidade e Publication Gate.</p>
-            <p class="project-result">A plataforma registra decisões auditáveis. Na edição de origem, implementei promoção governada com GitHub Apps, Rulesets, Actions, SHA-256, Ed25519 e revogação. A última promoção foi confirmada no GitHub; o aceite hospedado segue pendente. O Gate de dados permanece em <strong>Needs Review</strong>. Azure e AWS são arquiteturas de referência.</p>
+            <p>Uma análise só é confiável quando existe clareza sobre a origem, a qualidade e a autorização de uso dos dados. Desenvolvi o GAP para incorporar essas verificações ao pipeline, com contratos, testes de qualidade, linhagem, controles de privacidade e Publication Gate.</p>
+            <p class="project-result">A plataforma permite investigar inconsistências e registrar decisões auditáveis antes do consumo. Na edição de origem, implementei promoção governada de releases com GitHub Actions, GitHub Apps, Rulesets, Gitleaks, SHA-256, Ed25519 e revogação de credenciais temporárias. A última promoção foi confirmada no GitHub; o aceite hospedado permanece pendente. O Gate de dados segue em Needs Review, com publicação restrita. Azure e AWS são arquiteturas de referência; o processamento implementado é local.</p>
             <div class="card-actions">
               <a href="https://governed-analytics-platform.streamlit.app/" target="_blank" rel="noreferrer">Ver aplicação</a>
               <a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public" target="_blank" rel="noreferrer">GitHub</a>
@@ -140,8 +140,8 @@
             <div class="project-body">
               <div class="project-meta">Azure AI Foundry · GPT-4.1 Mini · Agents · Responses API · RAG · MCP</div>
               <h3>Governed AI Foundry | 2026</h3>
-              <p>Para evitar respostas sem evidência e preservar o controle de acesso e consumo, desenvolvi RAG com TF-IDF, citações, abstenção e MCP autenticado de leitura. Validei um piloto privado com Azure AI Foundry, GPT-4.1 Mini, Responses API, agentes versionados, Entra ID e RBAC.</p>
-              <p class="project-result">A <strong>demonstração pública offline</strong> recupera evidências sintéticas sem inferência externa; o piloto confirmou a integração autenticada. Orçamento persistente, limites de tokens, idempotência e fallback foram validados localmente. O assistente não decide sobre publicação.</p>
+              <p>Como aplicar IA à governança de dados sem perder o controle sobre a origem das respostas, o acesso e os custos? Desenvolvi um assistente RAG com TF-IDF que recupera evidências, apresenta citações verificáveis e se abstém quando a base não sustenta uma resposta.</p>
+              <p class="project-result">Validei a integração com Azure AI Foundry (Microsoft Foundry), GPT-4.1 Mini, Responses API e agentes versionados em um piloto privado, com Entra ID e RBAC, sem chaves locais. Também validei localmente orçamento persistente, limites de tokens, idempotência e fallback. A demonstração pública usa dados sintéticos, funciona offline e oferece MCP autenticado de leitura em loopback. O assistente não decide sobre publicação.</p>
               <div class="card-actions">
                 <a href="https://github.com/samuelmaia-analytics/governed-ai-foundry" target="_blank" rel="noreferrer">Ver demonstração offline</a>
               </div>
@@ -152,8 +152,8 @@
             <div class="project-body">
               <div class="project-meta">Databricks · PySpark · Delta Lake · Publication Gate</div>
               <h3>Azure Databricks Governed Lakehouse | 2026</h3>
-              <p>Dados de pedidos e produtos exigem verificações de integridade antes de chegarem ao consumo. Desenvolvi um Lakehouse em Python, <strong>PySpark e Delta Lake</strong> com camadas Raw/Bronze/Silver/Gold/Quarantine, schemas explícitos, reconciliações e Publication Gate.</p>
-              <p class="project-result">A execução local validou <strong>seis datasets Silver, quatro tabelas Gold e 33.819.106 ocorrências de produtos em pedidos</strong>, sem perdas ou multiplicações nas reconciliações Gold. Foram 186 testes na validação histórica e 192 testes sintéticos na revisão posterior. Azure Databricks permanece plataforma-alvo.</p>
+              <p>Processar grandes volumes de dados é apenas parte do desafio: as informações precisam manter a integridade e chegar ao consumo com a granularidade correta. Implementei um Lakehouse com PySpark e Delta Lake, schemas explícitos, camadas Raw/Bronze/Silver/Gold/Quarantine, regras de qualidade, Publication Gate e modelagem dimensional.</p>
+              <p class="project-result">Na execução local, validei seis datasets Silver e quatro tabelas Gold, incluindo 33.819.106 ocorrências de produtos em pedidos, sem perdas ou multiplicações nas reconciliações Gold documentadas. Foram 186 testes aprovados na validação histórica e 192 testes sintéticos na revisão posterior, sem reprocessar o dataset completo. Azure Databricks é a plataforma-alvo; a implantação em nuvem não foi comprovada.</p>
               <div class="card-actions">
                 <a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse" target="_blank" rel="noreferrer">GitHub</a>
               </div>
@@ -170,8 +170,8 @@
           <div class="project-body">
             <div class="project-meta">Python · SQL · DuckDB · Streamlit · Pipefy API</div>
             <h3>Central de Automação e Operações | 2026</h3>
-            <p>Workflows dispersos dificultam identificar atrasos, responsáveis e prioridades. Desenvolvi uma central em Python, SQL, DuckDB e Streamlit integrada ao Pipefy via API/GraphQL, com acompanhamento de SLA, backlog, criticidade e alertas.</p>
-            <p class="project-result">A aplicação consolida informações para identificar demandas vencidas, sem responsável ou prioritárias. Pode usar dados de demonstração quando a integração não está configurada, sem alegar ganhos quantitativos não medidos.</p>
+            <p>Quando informações operacionais ficam dispersas entre workflows, acompanhar prazos e definir prioridades se torna mais difícil. Desenvolvi uma central analítica integrada ao Pipefy via API/GraphQL, com Python, SQL, DuckDB e Streamlit, para consolidar SLA, backlog, criticidade e alertas.</p>
+            <p class="project-result">A aplicação permite identificar demandas vencidas, sem responsável ou prioritárias, com validações de qualidade e rastreabilidade antes da publicação. Há um modo de demonstração quando a integração não está configurada; ganhos de tempo não foram medidos.</p>
             <div class="card-actions">
               <a href="https://central-automacao-operacoes.streamlit.app/" target="_blank" rel="noreferrer">Demo</a>
               <a href="https://github.com/samuelmaia-analytics/central-automacao-operacoes" target="_blank" rel="noreferrer">GitHub</a>
