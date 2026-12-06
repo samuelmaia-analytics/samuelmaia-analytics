@@ -1,6 +1,6 @@
 # Samuel Maia — Engenharia de Dados
 
-**Engenheiro de Dados | Python, SQL, PySpark, dbt e Azure | Lakehouse, Governação e Qualidade de Dados | Cloud, CI/CD e DevSecOps | Azure AI Foundry e IA Aplicada**
+**Data Engineer | Analytics Engineering at Avanade | Cloud & Lakehouse | Data Governance | Applied AI**
 
 Atuo com Engenharia de Dados na Avanade (Analyst, Data Engineering), com foco em plataformas confiáveis, seguras e rastreáveis, da ingestão à publicação. Nos projetos pessoais, transformo problemas de qualidade, governação e IA em soluções com evidências verificáveis.
 
