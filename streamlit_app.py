@@ -16,7 +16,7 @@ from config.settings import get_settings
 from core.pipeline import build_portfolio_snapshot
 
 
-PORTFOLIO_URL = "https://samuelmaia-analytics.github.io/samuelmaia-analytics/"
+PORTFOLIO_URL = "https://www.samuelmaia-analytics.com.br/"
 LINKEDIN_URL = "https://www.linkedin.com/in/samuelmaia-analytics/"
 GITHUB_URL = "https://github.com/samuelmaia-analytics"
 EMAIL = "samuelmaia.carreira@gmail.com"
