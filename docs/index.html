@@ -128,7 +128,7 @@
             <h3>Governed Analytics Platform | 2026</h3>
             <p>Uma análise só é confiável quando existe clareza sobre a origem, a qualidade e a autorização de uso dos dados. Desenvolvi o GAP para incorporar essas verificações ao pipeline, com contratos, testes de qualidade, linhagem, controles de privacidade e Publication Gate.</p>
             <p class="project-result">A plataforma permite investigar inconsistências e registrar decisões auditáveis antes do consumo. Na edição de origem, implementei promoção governada de releases com GitHub Actions, GitHub Apps, Rulesets, Gitleaks, SHA-256, Ed25519 e revogação de credenciais temporárias. A última promoção foi confirmada no GitHub; o aceite hospedado permanece pendente. O Gate de dados segue em Needs Review, com publicação restrita. Azure e AWS são arquiteturas de referência; o processamento implementado é local.</p>
-            <p>Duas escolhas técnicas de dezembro de 2026, na edição de origem, que é privada:</p>
+            <p>Duas escolhas técnicas de dezembro de 2026, disponíveis no código público:</p>
             <p><strong>Publicar só depois da decisão registrada no PostgreSQL.</strong> A publicação e a exportação para o Power BI exigem uma aprovação do gate. Cada publicação feita por comando fica associada a uma decisão que pode ser consultada depois; em troca, nada é publicado quando o banco está indisponível.</p>
             <p><strong>Gerar os códigos publicados com chave secreta.</strong> A camada publicada, o Power BI e o dbt usam a mesma função HMAC-SHA-256. Quem tem os IDs originais não consegue recalcular os códigos sem a chave; em troca, perder ou trocar a chave exige gerar todas as saídas de novo.</p>
             <div class="card-actions">
