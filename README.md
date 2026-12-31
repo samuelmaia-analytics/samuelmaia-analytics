@@ -43,7 +43,8 @@ Central analítica integrada ao Pipefy por API GraphQL. Reúne SLA, backlog e al
 | Engenharia de dados | Python, SQL, PySpark, Spark SQL, Delta Lake, dbt, DuckDB, PostgreSQL |
 | Qualidade e governança | Data Contracts, Data Quality, linhagem, reconciliação, Quarantine, Publication Gate |
 | Aplicações e BI | Streamlit, FastAPI, Power BI, DAX, n8n, Prefect |
-| DevSecOps | GitHub Actions, Docker, pytest, Ruff, mypy, Gitleaks |
+| DevSecOps | Gestão de repositórios no GitHub (regras de branch, CODEOWNERS, revisão por PR), GitHub Actions, Gitleaks, pip-audit, Dependabot, commits assinados, Docker, pytest, Ruff, mypy |
+| IA e machine learning | RAG, MCP, governança de agentes com AGENTS.md e skills, scikit-learn, XGBoost, MLflow |
 | Laboratórios | Azure Databricks, Snowflake, Microsoft Fabric, Azure AI Foundry, AWS |
 
 ## Formação
