@@ -10,7 +10,7 @@ Trabalho com Engenharia de Dados na Avanade desde outubro de 2026, como Analyst,
 
 ### [Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public)
 
-Uma análise só é confiável quando se sabe a origem, a qualidade e a autorização de uso dos dados. O GAP verifica isso dentro do pipeline e registra uma decisão auditável antes do consumo, com contratos, testes, linhagem e Publication Gate.
+Uma análise só é confiável quando se sabe a origem, a qualidade e a autorização de uso dos dados. O GAP verifica isso dentro do pipeline e registra uma decisão auditável antes do consumo, com contratos, testes, linhagem e Publication Gate. As páginas de receita, vendedores e retenção usam totais reais agregados da Olist, sem linhas individuais nem grupos com menos de 10 registros. Em 29 e 30/12/2026, quatro execuções locais do n8n demonstraram checagens de qualidade, interrupção por falha e separação de 50 linhas com defeitos na Quarantine.
 
 Em 30/12/2026, repeti o cálculo dos totais no Snowflake e no Microsoft Fabric, com 99.441 pedidos e 112.650 itens públicos da Olist. Os valores por mês e região e por estado ficaram iguais aos aprovados. Foram testes pontuais: o pipeline roda localmente, e Azure e AWS são arquiteturas de referência.
 
@@ -20,7 +20,7 @@ Em 30/12/2026, repeti o cálculo dos totais no Snowflake e no Microsoft Fabric, 
 
 ### [Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse)
 
-Lakehouse em PySpark e Delta Lake, com quarentena, Publication Gate, linhagem e modelo dimensional. A base completa, com 33.819.106 ocorrências de produtos em pedidos, foi reconciliada localmente, sem perdas. O pipeline também rodou no Azure Databricks e no Databricks Free Edition, em execuções manuais com dados sintéticos.
+Lakehouse em PySpark e Delta Lake, com quarentena, Publication Gate, linhagem e modelo dimensional. A base completa, com 33.819.106 ocorrências de produtos em pedidos, foi reconciliada localmente, sem perdas. O pipeline também rodou no Azure Databricks e no Databricks Free Edition, em execuções manuais com dados sintéticos. Em 30/12/2026, o CI aprovou 568 testes com dados sintéticos e 43 de navegador. O dashboard ganhou indicadores e notas mais legíveis, e os diagramas passaram a seguir evidências do código. As execuções em nuvem continuam manuais, sem agendamento.
 
 `PySpark` `Delta Lake` `Databricks` `pytest` `Playwright`
 
