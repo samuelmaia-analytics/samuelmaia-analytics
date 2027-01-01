@@ -84,7 +84,7 @@ $env:PORTFOLIO_GENAI_BASE_URL="https://api.openai.com/v1"
 $env:PORTFOLIO_GENAI_API_KEY="your-api-key"
 ```
 
-See `docs/genai_analytics.md` for the provider contract and operating model.
+See `documentation/genai_analytics.md` for the provider contract and operating model.
 
 ## Change Driver Thresholds
 
@@ -106,7 +106,7 @@ The current sanitized runtime configuration can be reviewed in:
 Data governance and LGPD baseline are documented in:
 
 - `config/data_governance.json`
-- `docs/governance_lgpd.md`
+- `documentation/governance_lgpd.md`
 
 Governance policy validation is also available in:
 
@@ -121,12 +121,12 @@ Analytics-engineering validation is also available in:
 
 Additional operating references:
 
-- `docs/api.md`
-- `docs/business-case.md`
-- `docs/metric-layer.md`
-- `docs/data-governance.md`
-- `docs/data-quality.md`
-- `docs/roadmap.md`
+- `documentation/api.md`
+- `documentation/business-case.md`
+- `documentation/metric-layer.md`
+- `documentation/data-governance.md`
+- `documentation/data-quality.md`
+- `documentation/roadmap.md`
 
 ## Analytics Engineering Layer
 
