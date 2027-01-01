@@ -2,11 +2,17 @@
 
 [Site do portfólio](https://www.samuelmaia-analytics.com.br/) · [Perfil](README.md)
 
-Projetos pessoais, independentes da Avanade e de seus clientes. Os resultados valem para a execução e a data indicadas em cada repositório.
+Projetos pessoais, independentes da Avanade e de seus clientes. Resultados, datas e limites estão no [perfil](README.md) e em cada repositório.
 
-1. **[Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public):** Uma análise só é confiável quando se sabe a origem, a qualidade e a autorização de uso dos dados. O GAP verifica isso dentro do pipeline e registra uma decisão auditável antes do consumo, com contratos, testes, linhagem e Publication Gate. As páginas de receita, vendedores e retenção usam totais reais agregados da Olist, sem linhas individuais nem grupos com menos de 10 registros. Em 29 e 30/12/2026, quatro execuções locais do n8n demonstraram checagens de qualidade, interrupção por falha e separação de 50 linhas com defeitos na Quarantine. Em 30/12/2026, repeti o cálculo dos totais no Snowflake e no Microsoft Fabric, com 99.441 pedidos e 112.650 itens públicos da Olist. Os valores por mês e região e por estado ficaram iguais aos aprovados. Foram testes pontuais: o pipeline roda localmente, e Azure e AWS são arquiteturas de referência. [Aplicativo](https://governed-analytics-platform.streamlit.app/).
-2. **[Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse):** Lakehouse em PySpark e Delta Lake, com quarentena, Publication Gate, linhagem e modelo dimensional. A base completa, com 33.819.106 ocorrências de produtos em pedidos, foi reconciliada localmente, sem perdas. O pipeline também rodou no Azure Databricks e no Databricks Free Edition, em execuções manuais com dados sintéticos. Em 30/12/2026, o CI aprovou 568 testes com dados sintéticos e 43 de navegador. O dashboard ganhou indicadores e notas mais legíveis, e os diagramas passaram a seguir evidências do código. As execuções em nuvem continuam manuais, sem agendamento.
-3. **[Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry):** Assistente RAG para governança de dados que cita as fontes e se abstém quando não há evidência. A demonstração pública funciona offline, com dados sintéticos. A integração com Azure AI Foundry foi validada em um piloto privado, com Entra ID e RBAC.
-4. **[Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes):** Central analítica integrada ao Pipefy por API GraphQL. Reúne SLA, backlog e alertas para mostrar demandas vencidas ou sem responsável. Tem modo de demonstração.
+## Em destaque
 
-Também disponíveis: [contador de acessos serverless na AWS](https://github.com/samuelmaia-analytics/aws-serverless-access-counter), feito em grupo no AWS re/Start, [Churn Prediction](https://github.com/samuelmaia-analytics/churn-prediction) e [Revenue Intelligence](https://github.com/samuelmaia-analytics/revenue-intelligence-platform-suite).
+1. **[Governed Analytics Platform (GAP)](https://github.com/samuelmaia-analytics/governed-analytics-platform-public):** registra por que um dado foi aprovado, precisa de revisão ou foi bloqueado antes de chegar ao relatório. Roda localmente, e refiz os totais no Snowflake e no Microsoft Fabric com dados públicos reais. [Aplicativo](https://governed-analytics-platform.streamlit.app/).
+2. **[Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse):** separa pedidos e itens em fatos distintos para que um join não multiplique linhas. A base completa foi reconciliada localmente; no Databricks, o pipeline rodou com dados sintéticos.
+3. **[Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry):** assistente que cita o trecho usado na resposta e se abstém quando não há evidência. A demonstração pública roda offline, com um contrato fictício.
+
+## Outros projetos
+
+- [Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes): SLA, backlog e alertas a partir do Pipefy, com modo de demonstração.
+- [Churn Prediction](https://github.com/samuelmaia-analytics/churn-prediction): modelo de retenção com priorização de clientes e monitoramento de drift.
+- [Revenue Intelligence](https://github.com/samuelmaia-analytics/revenue-intelligence-platform-suite): métricas de receita e retenção com definições únicas.
+- [Contador de acessos na AWS](https://github.com/samuelmaia-analytics/aws-serverless-access-counter): trabalho em grupo do AWS re/Start, com participação minha na implementação.
