@@ -15,4 +15,4 @@ Projetos pessoais, independentes da Avanade e de seus clientes. Resultados, data
 - [Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes): SLA, backlog e alertas a partir do Pipefy, com modo de demonstração.
 - [Churn Prediction](https://github.com/samuelmaia-analytics/churn-prediction): modelo de retenção com priorização de clientes e monitoramento de drift.
 - [Revenue Intelligence](https://github.com/samuelmaia-analytics/revenue-intelligence-platform-suite): métricas de receita e retenção com definições únicas.
-- [Contador de acessos na AWS](https://github.com/samuelmaia-analytics/aws-serverless-access-counter): trabalho em grupo do AWS re/Start, com participação minha na implementação.
+- [Contador de acessos na AWS](https://github.com/samuelmaia-analytics/aws-serverless-access-counter): trabalho de conclusão do AWS re/Start. Desenvolvi o projeto e o código; a solução não foi colocada em funcionamento na AWS.
