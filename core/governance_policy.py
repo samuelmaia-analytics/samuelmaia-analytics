@@ -53,6 +53,12 @@ def _check_auth_configuration(settings: Settings) -> dict[str, str]:
             "status": "fail",
             "detail": "JWT is enabled but the secret is shorter than the minimum required length.",
         }
+    if settings.active_api_keys != settings.service_api_keys:
+        return {
+            "check": "auth_configuration",
+            "status": "fail",
+            "detail": "The public demo API key is configured outside an explicit dev environment.",
+        }
     if not settings.service_api_keys and not settings.jwt_enabled:
         return {
             "check": "auth_configuration",

@@ -6,6 +6,11 @@ from functools import lru_cache
 from pathlib import Path
 
 
+DEMO_API_KEY = "portfolio-demo-key"
+# Published in this repository, so it can never protect anything.
+EXAMPLE_JWT_SECRET = "replace-with-a-32-char-minimum-secret"
+
+
 @dataclass(frozen=True)
 class Settings:
     env: str
@@ -39,6 +44,13 @@ class Settings:
     change_material_threshold: float
     change_critical_threshold: float
 
+    @property
+    def active_api_keys(self) -> tuple[str, ...]:
+        """Keys the API accepts. The public demo key only works in an explicit dev environment."""
+        if self.env == "dev":
+            return self.service_api_keys
+        return tuple(key for key in self.service_api_keys if key != DEMO_API_KEY)
+
 
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
@@ -46,15 +58,17 @@ def get_settings() -> Settings:
     data_dir = root / os.getenv("PORTFOLIO_DATA_DIR", "data")
     artifacts_dir = root / os.getenv("PORTFOLIO_ARTIFACTS_DIR", "data/processed")
     observability_dir = root / os.getenv("PORTFOLIO_OBSERVABILITY_DIR", "data/observability")
+    env = os.getenv("PORTFOLIO_ENV", "").strip().lower() or "unspecified"
+    default_api_key = DEMO_API_KEY if env == "dev" else ""
     api_keys = tuple(
         key.strip()
-        for key in os.getenv("PORTFOLIO_SERVICE_API_KEYS", "portfolio-demo-key").split(",")
+        for key in os.getenv("PORTFOLIO_SERVICE_API_KEYS", default_api_key).split(",")
         if key.strip()
     )
     api_key_scopes: dict[str, tuple[str, ...]] = {}
     raw_scope_map = os.getenv(
         "PORTFOLIO_SERVICE_API_KEY_SCOPES",
-        "portfolio-demo-key:snapshot,metrics,insights,repositories,admin",
+        f"{DEMO_API_KEY}:snapshot,metrics,insights,repositories,admin",
     )
     for item in raw_scope_map.split(";"):
         item = item.strip()
@@ -70,9 +84,11 @@ def get_settings() -> Settings:
         raise ValueError(
             "PORTFOLIO_JWT_SECRET must be at least 32 characters when JWT auth is enabled."
         )
+    if jwt_enabled and jwt_secret == EXAMPLE_JWT_SECRET:
+        raise ValueError("PORTFOLIO_JWT_SECRET must not be the published example value.")
 
     return Settings(
-        env=os.getenv("PORTFOLIO_ENV", "dev"),
+        env=env,
         log_level=os.getenv("PORTFOLIO_LOG_LEVEL", "INFO"),
         config_dir=root / "config",
         data_dir=data_dir,
