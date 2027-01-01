@@ -31,8 +31,8 @@ python -m core.cli analytics-checks
 Update documentation when behavior changes in:
 
 - `README.md` and `README.pt-BR.md` for user-facing positioning
-- `docs/quickstart.md` for runtime or setup changes
-- `docs/architecture.md` when operating model or structure changes
+- `documentation/quickstart.md` for runtime or setup changes
+- `documentation/architecture.md` when operating model or structure changes
 - contracts and governance docs when output shapes or policies change
 
 ## Pull Request Guidance

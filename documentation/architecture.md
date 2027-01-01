@@ -13,7 +13,8 @@ assets/     styling and visual assets
 config/     centralized settings, rules, prompts, and semantic metric definitions
 core/       domain logic, pipeline orchestration, quality, metrics, GenAI, observability
 data/       raw sample inputs, processed outputs, and observability logs
-docs/       architecture and operating documentation
+docs/       public portfolio site
+documentation/ architecture and operating documentation
 services/   FastAPI service layer
 tests/      automated validation for the core platform scaffold
 ```

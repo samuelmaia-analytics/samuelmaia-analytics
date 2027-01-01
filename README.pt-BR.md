@@ -1,14 +1,11 @@
 # Samuel Maia
 
-**Data Engineer | Analytics Engineering at Avanade | Cloud & Lakehouse | Data Governance | Applied AI**
+**Engenharia de Dados | Analytics Engineering na Avanade | Cloud e Lakehouse | Governança de Dados | IA Aplicada**
 
-Trabalho com Engenharia de Dados na Avanade desde outubro de 2026, como Analyst, Data Engineering. Os projetos abaixo são pessoais e independentes da Avanade e de seus clientes.
+Trabalho com Engenharia de Dados na Avanade desde outubro de 2026, como Analyst, Data Engineering. Nos meus projetos pessoais, independentes da Avanade e de seus clientes, investigo como um pipeline pode mostrar de onde veio um dado, se ele passou nas verificações e por que foi liberado ou retido.
 
-- **[Governed Analytics Platform](https://github.com/samuelmaia-analytics/governed-analytics-platform-public):** Uma análise só é confiável quando se sabe a origem, a qualidade e a autorização de uso dos dados. O GAP verifica isso dentro do pipeline e registra uma decisão auditável antes do consumo, com contratos, testes, linhagem e Publication Gate. As páginas de receita, vendedores e retenção usam totais reais agregados da Olist, sem linhas individuais nem grupos com menos de 10 registros. Em 29 e 30/12/2026, quatro execuções locais do n8n demonstraram checagens de qualidade, interrupção por falha e separação de 50 linhas com defeitos na Quarantine.
-- **[Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse):** Lakehouse em PySpark e Delta Lake, com quarentena, Publication Gate, linhagem e modelo dimensional. A base completa, com 33.819.106 ocorrências de produtos em pedidos, foi reconciliada localmente, sem perdas. O pipeline também rodou no Azure Databricks e no Databricks Free Edition, em execuções manuais com dados sintéticos. Em 30/12/2026, o CI aprovou 568 testes com dados sintéticos e 43 de navegador. O dashboard ganhou indicadores e notas mais legíveis, e os diagramas passaram a seguir evidências do código. As execuções em nuvem continuam manuais, sem agendamento.
-- **[Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry):** Assistente RAG para governança de dados que cita as fontes e se abstém quando não há evidência. A demonstração pública funciona offline, com dados sintéticos. A integração com Azure AI Foundry foi validada em um piloto privado, com Entra ID e RBAC.
-- **[Central de Automação e Operações](https://github.com/samuelmaia-analytics/central-automacao-operacoes):** Central analítica integrada ao Pipefy por API GraphQL. Reúne SLA, backlog e alertas para mostrar demandas vencidas ou sem responsável. Tem modo de demonstração.
+- **[Governed Analytics Platform (GAP)](https://github.com/samuelmaia-analytics/governed-analytics-platform-public):** registra a decisão de aprovar, revisar ou bloquear um dado antes do consumo.
+- **[Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse):** Lakehouse em PySpark e Delta Lake, com granularidade definida para não multiplicar linhas nos joins.
+- **[Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry):** assistente que cita a fonte de cada resposta ou se abstém.
 
-No GAP, testes pontuais no Snowflake e no Microsoft Fabric reproduziram os totais aprovados em 30/12/2026. O pipeline continua local.
-
-[Perfil completo](README.md) · [Portfólio](https://www.samuelmaia-analytics.com.br/) · [Currículo](https://www.samuelmaia-analytics.com.br/assets/Samuel_Maia_Curriculo.pdf) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/)
+[Perfil completo, com resultados e limites](README.md) · [Portfólio](https://www.samuelmaia-analytics.com.br/) · [Currículo](https://www.samuelmaia-analytics.com.br/assets/Samuel_Maia_Curriculo.pdf) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/)

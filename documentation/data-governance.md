@@ -18,4 +18,4 @@ The root scaffold uses a lightweight but explicit governance layer suitable for 
 - `config/data_governance.json`
 - `core/governance_policy.py`
 - `core/privacy_governance.py`
-- `docs/governance_lgpd.md`
+- `documentation/governance_lgpd.md`
