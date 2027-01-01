@@ -9,6 +9,11 @@ coverage.xml
 *.pyc
 *.egg-info/
 
+# Local secrets
+.env
+.env.*
+!.env.example
+
 # Generated runtime state
 data/observability/events.jsonl
 data/processed/history/
