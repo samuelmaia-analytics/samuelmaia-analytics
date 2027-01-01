@@ -50,7 +50,7 @@ An AI answer without a source does not help someone who has to justify a data ru
 - [Automation and Operations Hub](https://github.com/samuelmaia-analytics/central-automacao-operacoes): SLA, backlog and alerts from Pipefy, through GraphQL.
 - [Churn Prediction](https://github.com/samuelmaia-analytics/churn-prediction): customer prioritization and drift monitoring.
 - [Revenue Intelligence](https://github.com/samuelmaia-analytics/revenue-intelligence-platform-suite): revenue and retention metrics with single definitions.
-- [Serverless access counter on AWS](https://github.com/samuelmaia-analytics/aws-serverless-access-counter): AWS re/Start group project, in which I took part in the implementation.
+- [Serverless access counter on AWS](https://github.com/samuelmaia-analytics/aws-serverless-access-counter): AWS re/Start final project. I developed the design and the code; the solution was not deployed on AWS.
 
 ## Skills
 
