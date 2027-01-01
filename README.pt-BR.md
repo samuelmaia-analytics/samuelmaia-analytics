@@ -1,6 +1,6 @@
 # Samuel Maia
 
-**Data Engineer | Analytics Engineering at Avanade | Cloud & Lakehouse | Data Governance | Applied AI**
+**Engenharia de Dados | Analytics Engineering na Avanade | Cloud e Lakehouse | Governança de Dados | IA Aplicada**
 
 Trabalho com Engenharia de Dados na Avanade desde outubro de 2026, como Analyst, Data Engineering. Nos meus projetos pessoais, independentes da Avanade e de seus clientes, investigo como um pipeline pode mostrar de onde veio um dado, se ele passou nas verificações e por que foi liberado ou retido.
 

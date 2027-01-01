@@ -30,7 +30,7 @@ In the local run with the public Instacart dataset, all 33,819,106 product occur
 
 `PySpark` `Delta Lake` `Databricks` `pytest` `Playwright`
 
-### [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry)
+### [Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry/blob/main/README.en.md)
 
 An AI answer without a source does not help someone who has to justify a data rule. This assistant cites the file, the lines and the hash of the passage it used, and declines to answer when the source does not support a reply. It only reads: it does not run SQL, write or publish.
 
