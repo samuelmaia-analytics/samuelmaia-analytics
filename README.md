@@ -61,7 +61,7 @@ Uma resposta de IA sem fonte não ajuda quem precisa justificar uma regra de dad
 | IA e machine learning, em projetos | RAG, MCP, scikit-learn, XGBoost, MLflow |
 | Governança de agentes de IA | Regras em AGENTS.md, permissões, agentes com escopo definido, criação e auditoria de skills |
 | Entrega e aplicações, em projetos | GitHub Actions, pytest, Playwright, Docker, Gitleaks, Streamlit, FastAPI, GraphQL, n8n |
-| Nuvem, em execuções pontuais | Microsoft Fabric, Power BI e Snowflake com dados públicos reais; Azure Databricks e Azure AI Foundry com dados sintéticos; AWS em trabalho de grupo |
+| Nuvem | Em execuções pontuais: Microsoft Fabric, Power BI e Snowflake com dados públicos reais; Azure Databricks e Azure AI Foundry com dados sintéticos. AWS em projeto de arquitetura, sem implantação |
 
 ## Formação
 

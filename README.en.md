@@ -61,7 +61,7 @@ An AI answer without a source does not help someone who has to justify a data ru
 | AI and machine learning, in projects | RAG, MCP, scikit-learn, XGBoost, MLflow |
 | AI agent governance | Rules in AGENTS.md, permissions, agents with a defined scope, creating and auditing skills |
 | Delivery and applications, in projects | GitHub Actions, pytest, Playwright, Docker, Gitleaks, Streamlit, FastAPI, GraphQL, n8n |
-| Cloud, in one-off runs | Microsoft Fabric, Power BI and Snowflake with real public data; Azure Databricks and Azure AI Foundry with synthetic data; AWS as group work |
+| Cloud | In one-off runs: Microsoft Fabric, Power BI and Snowflake with real public data; Azure Databricks and Azure AI Foundry with synthetic data. AWS in an architecture project, not deployed |
 
 ## Education
 

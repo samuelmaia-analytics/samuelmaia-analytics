@@ -143,10 +143,10 @@ def main() -> None:
     with project3:
         render_info_card(
             "AWS Serverless Access Counter",
-            "Arquitetura serverless construída no AWS re/Start utilizando 10 serviços AWS para entrega web, API, persistência, segurança, observabilidade e custos.",
+            "Projeto de arquitetura serverless do AWS re/Start, com código da página e da função Lambda, sem implantação na AWS.",
         )
         st.markdown(
-            "**Stack AWS:** CloudFront · S3 · API Gateway · Lambda · DynamoDB · CloudWatch · IAM · WAF · SNS · Budgets"
+            "**Serviços no desenho:** CloudFront · S3 · API Gateway · Lambda · DynamoDB · CloudWatch · IAM · WAF · SNS · Budgets"
         )
         st.link_button(
             "Ver repositório",
@@ -158,11 +158,10 @@ def main() -> None:
         "Impacto demonstrado",
         "Métricas abaixo descrevem escopo implementado nos projetos — não são percentuais fictícios de economia ou produtividade.",
     )
-    impact_cols = st.columns(4)
+    impact_cols = st.columns(3)
     impact_cols[0].metric("Camadas de dados", "4")
     impact_cols[1].metric("Estados de publicação", "3")
     impact_cols[2].metric("Workflows GitHub Actions", "7")
-    impact_cols[3].metric("Serviços AWS no TCC", "10")
 
     render_section_header(
         "Stack principal",
