@@ -8,15 +8,18 @@
   <meta property="og:description" content="Projetos pessoais com evidências e limites: Governed Analytics Platform, Azure Databricks Governed Lakehouse e Governed AI Foundry." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.samuelmaia-analytics.com.br/" />
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/256553462?s=1200&v=4" />
+  <meta property="og:image" content="https://www.samuelmaia-analytics.com.br/assets/compartilhar-pt.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Samuel Maia, Engenharia de Dados, Analyst, Data Engineering na Avanade" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://www.samuelmaia-analytics.com.br/" />
   <link rel="alternate" hreflang="pt-BR" href="https://www.samuelmaia-analytics.com.br/" />
   <link rel="alternate" hreflang="en" href="https://www.samuelmaia-analytics.com.br/en.html" />
   <title>Samuel Maia | Engenharia de Dados, governança e IA aplicada</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="assets/icone-180.png" />
+  <link rel="preload" href="assets/fontes/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -84,20 +87,7 @@
           <a class="text-link" href="https://github.com/samuelmaia-analytics?tab=repositories">Ver todos no GitHub →</a>
         </div>
 
-        <article class="project-card featured">
-          <div class="project-media">
-            <a class="app-preview" href="https://governed-analytics-platform.streamlit.app/revenue-analytics">
-              <img src="assets/gap-painel.webp" width="1100" height="854" alt="Página Receita e entregas do GAP: GMV de R$ 15,79 milhões, 98.353 pedidos e gráfico de GMV por mês." />
-              <span>Abrir esta página do painel</span>
-            </a>
-            <div class="project-visual lakehouse-visual" role="img" aria-label="Fluxo do GAP: Raw, Bronze, Silver, Gold e Publication Gate">
-              <div class="flow-node">Raw</div><div class="flow-line"></div>
-              <div class="flow-node">Bronze</div><div class="flow-line"></div>
-              <div class="flow-node">Silver</div><div class="flow-line"></div>
-              <div class="flow-node">Gold</div><div class="flow-line"></div>
-              <div class="flow-node gate">Gate</div>
-            </div>
-          </div>
+        <article class="project-card project-wide">
           <div class="project-body">
             <div class="project-meta">Python · SQL · dbt · DuckDB · PostgreSQL</div>
             <h3>Governed Analytics Platform (GAP)</h3>
@@ -109,36 +99,68 @@
               <a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public">Código</a>
             </div>
             <p class="app-note">O painel usa hospedagem gratuita e costuma levar cerca de 10 segundos para abrir. Às vezes demora mais.</p>
+            <a class="app-preview" href="https://governed-analytics-platform.streamlit.app/revenue-analytics">
+              <img src="assets/gap-painel.webp" width="1100" height="854" alt="Página Receita e entregas do GAP: GMV de R$ 15,79 milhões, 98.353 pedidos e gráfico de GMV por mês." />
+              <span>Abrir esta página do painel</span>
+            </a>
+          </div>
+          <div class="project-media">
+            <figure class="diagram">
+              <p class="drag-hint">Arraste o diagrama para o lado para ver tudo.</p>
+              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagrama: Fluxo do GAP: da origem do dado à decisão de publicar">
+                <img class="anim" src="assets/diagramas/gap-pt.svg" width="960" height="812" loading="lazy" alt="Os arquivos de origem são conferidos, padronizados e reunidos na tabela analítica; linhas rejeitadas vão para a quarentena. Na mesma execução, o pipeline classifica os dados e verifica contratos, regras de negócio, qualidade e privacidade. O Publication Gate avalia cinco critérios em ordem, grava a decisão no PostgreSQL e só então libera ou encerra sem publicar." />
+                <img class="still" src="assets/diagramas/gap-pt-parado.svg" width="960" height="812" loading="lazy" alt="Os arquivos de origem são conferidos, padronizados e reunidos na tabela analítica; linhas rejeitadas vão para a quarentena. Na mesma execução, o pipeline classifica os dados e verifica contratos, regras de negócio, qualidade e privacidade. O Publication Gate avalia cinco critérios em ordem, grava a decisão no PostgreSQL e só então libera ou encerra sem publicar." />
+              </div>
+              <figcaption><label><input type="checkbox" class="diagram-pause" /> Pausar a animação</label><a href="assets/diagramas/gap-pt.svg" aria-label="Abrir em tamanho maior: Fluxo do GAP: da origem do dado à decisão de publicar">Abrir em tamanho maior</a></figcaption>
+            </figure>
           </div>
         </article>
 
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-body">
-              <div class="project-meta">PySpark · Delta Lake · Databricks</div>
-              <h3>Azure Databricks Governed Lakehouse</h3>
-              <p>Um join sem granularidade definida multiplica linhas e distorce a análise sem gerar erro. Separei pedidos e itens em fatos distintos e agreguei os itens antes do join. Só dados aprovados pelo Publication Gate chegam à Silver.</p>
-              <p class="project-result">Na base pública completa do Instacart, 33.819.106 ocorrências de produtos foram reconciliadas sem perdas nem multiplicações.</p>
-              <p class="project-limit"><strong>Limite:</strong> a base completa rodou só localmente. No Databricks, as execuções foram manuais, com dados sintéticos.</p>
-              <div class="card-actions">
-                <a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse">Código e documentação</a>
-              </div>
+        <article class="project-card project-wide">
+          <div class="project-body">
+            <div class="project-meta">PySpark · Delta Lake · Databricks</div>
+            <h3>Azure Databricks Governed Lakehouse</h3>
+            <p>Um join sem granularidade definida multiplica linhas e distorce a análise sem gerar erro. Separei pedidos e itens em fatos distintos e agreguei os itens antes do join. Só dados aprovados pelo Publication Gate chegam à Silver.</p>
+            <p class="project-result">Na base pública completa do Instacart, 33.819.106 ocorrências de produtos foram reconciliadas sem perdas nem multiplicações.</p>
+            <p class="project-limit"><strong>Limite:</strong> a base completa rodou só localmente. No Databricks, as execuções foram manuais, com dados sintéticos.</p>
+            <div class="card-actions">
+              <a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse">Código e documentação</a>
             </div>
-          </article>
+          </div>
+          <div class="project-media">
+            <figure class="diagram">
+              <p class="drag-hint">Arraste o diagrama para o lado para ver tudo.</p>
+              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagrama: Lakehouse: agregar os itens antes do join mantém uma linha por pedido">
+                <img class="anim" src="assets/diagramas/lakehouse-pt.svg" width="960" height="800" loading="lazy" alt="Três pedidos e cinco itens. No join direto, os três pedidos viram seis linhas. No projeto, os itens são agregados por pedido antes do join, e o resultado continua com três linhas; o pedido sem itens informados fica com contagem nula. Chaves, linhas, totais e produtos são conferidos antes da gravação. Se algo falha, nenhuma tabela Gold é gravada." />
+                <img class="still" src="assets/diagramas/lakehouse-pt-parado.svg" width="960" height="800" loading="lazy" alt="Três pedidos e cinco itens. No join direto, os três pedidos viram seis linhas. No projeto, os itens são agregados por pedido antes do join, e o resultado continua com três linhas; o pedido sem itens informados fica com contagem nula. Chaves, linhas, totais e produtos são conferidos antes da gravação. Se algo falha, nenhuma tabela Gold é gravada." />
+              </div>
+              <figcaption><label><input type="checkbox" class="diagram-pause" /> Pausar a animação</label><a href="assets/diagramas/lakehouse-pt.svg" aria-label="Abrir em tamanho maior: Lakehouse: agregar os itens antes do join mantém uma linha por pedido">Abrir em tamanho maior</a></figcaption>
+            </figure>
+          </div>
+        </article>
 
-          <article class="project-card">
-            <div class="project-body">
-              <div class="project-meta">Python · RAG · TF-IDF · MCP</div>
-              <h3>Governed AI Foundry</h3>
-              <p>Uma resposta de IA sem fonte não ajuda quem precisa justificar uma regra de dados. Este assistente responde com o trecho original, mostra arquivo, linhas e hash, e se abstém quando a base não sustenta a resposta.</p>
-              <p class="project-result">O assistente só lê. Ele não grava, não executa SQL e não decide sobre publicação.</p>
-              <p class="project-limit"><strong>Limite:</strong> a demonstração pública usa um contrato fictício e não tem modelo de linguagem. A integração com Azure AI Foundry foi testada em piloto privado.</p>
-              <div class="card-actions">
-                <a href="https://github.com/samuelmaia-analytics/governed-ai-foundry">Código e demonstração</a>
-              </div>
+        <article class="project-card project-wide">
+          <div class="project-body">
+            <div class="project-meta">Python · RAG · TF-IDF · MCP</div>
+            <h3>Governed AI Foundry</h3>
+            <p>Uma resposta de IA sem fonte não ajuda quem precisa justificar uma regra de dados. Este assistente responde com o trecho original, mostra arquivo, linhas e hash, e se abstém quando a base não sustenta a resposta.</p>
+            <p class="project-result">O assistente só lê. Ele não grava, não executa SQL e não decide sobre publicação.</p>
+            <p class="project-limit"><strong>Limite:</strong> a demonstração pública usa um contrato fictício e não tem modelo de linguagem. A integração com Azure AI Foundry foi testada em piloto privado.</p>
+            <div class="card-actions">
+              <a href="https://github.com/samuelmaia-analytics/governed-ai-foundry">Código e demonstração</a>
             </div>
-          </article>
-        </div>
+          </div>
+          <div class="project-media">
+            <figure class="diagram">
+              <p class="drag-hint">Arraste o diagrama para o lado para ver tudo.</p>
+              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagrama: Foundry: por que o assistente responde, se abstém ou recusa">
+                <img class="anim" src="assets/diagramas/foundry-pt.svg" width="960" height="734" loading="lazy" alt="Uma fonte só entra na base se estiver aprovada, em pasta permitida, sem alteração e sem dado pessoal. Quatro perguntas passam pelas mesmas verificações. A primeira recebe a citação. A segunda não tem termos em comum com a fonte, e o assistente se abstém. A terceira traz um CPF e é recusada antes da busca. A quarta recebe uma citação que não responde à pergunta, um limite conhecido. O Publication Gate decide sem consultar o assistente." />
+                <img class="still" src="assets/diagramas/foundry-pt-parado.svg" width="960" height="734" loading="lazy" alt="Uma fonte só entra na base se estiver aprovada, em pasta permitida, sem alteração e sem dado pessoal. Quatro perguntas passam pelas mesmas verificações. A primeira recebe a citação. A segunda não tem termos em comum com a fonte, e o assistente se abstém. A terceira traz um CPF e é recusada antes da busca. A quarta recebe uma citação que não responde à pergunta, um limite conhecido. O Publication Gate decide sem consultar o assistente." />
+              </div>
+              <figcaption><label><input type="checkbox" class="diagram-pause" /> Pausar a animação</label><a href="assets/diagramas/foundry-pt.svg" aria-label="Abrir em tamanho maior: Foundry: por que o assistente responde, se abstém ou recusa">Abrir em tamanho maior</a></figcaption>
+            </figure>
+          </div>
+        </article>
 
         <h3 class="sub-head">Outros projetos</h3>
         <div class="compact-grid four">
@@ -193,10 +215,15 @@
           <div class="timeline-item current"><span>out/2026–atual</span><div><h3>Avanade</h3><p><strong>Analyst, Data Engineering</strong></p><p>Desenvolvo soluções de dados com Python e SQL, da integração de fontes diferentes aos indicadores e painéis para o negócio. Modelo e reconcilio dados, investigo divergências e transformo regras de negócio em cálculos testados. Aplico controles de qualidade e segurança, versiono com Git e documento as soluções.</p></div></div>
           <div class="timeline-item"><span>ago/2022–set/2026</span><div><h3>Samuel Maia Analytics</h3><p><strong>Analytics Engineer / Data &amp; BI Consultant</strong></p><p>Pipelines, modelos dimensionais e aplicações analíticas com Python, SQL, dbt, DuckDB, PostgreSQL, Power BI e Streamlit.</p></div></div>
           <div class="timeline-item"><span>mar/2019–mar/2021</span><div><h3>Piauí Consult · O Boticário (franquia regional) e Piauí Eletro</h3><p><strong>Assistente de TI</strong></p><p>Implantei o OCS Inventory em uma operação com unidades em todo o Piauí, que não tinha controle automatizado de TI. Com equipamentos e programas instalados reunidos em um só lugar, estimo que o tempo de localização e conferência do inventário caiu cerca de 80%. Integrei dados de PDV, ERP e inventário e automatizei indicadores.</p></div></div>
-          <div class="timeline-item"><span>jul/2018–dez/2018</span><div><h3>Via Bebidas · Operação Ambev</h3><p><strong>Assistente Financeiro</strong></p><p>Consolidei dados financeiros e comerciais e preparei relatórios de metas para apoiar a operação.</p></div></div>
-          <div class="timeline-item"><span>jun/2015–jun/2018</span><div><h3>i9life</h3><p><strong>Analista de Dados</strong></p><p>Automatizei a preparação de indicadores comerciais com SQL, Excel, Python e pandas.</p></div></div>
-          <div class="timeline-item"><span>set/2009–mar/2014</span><div><h3>Banco Santander</h3><p><strong>Assistente de Atendimento PF/PJ</strong></p><p>Atendimento, operações e backoffice, com dois reconhecimentos pela qualidade do atendimento.</p></div></div>
         </div>
+        <details class="earlier-jobs">
+          <summary>Experiências de 2009 a 2018</summary>
+          <div class="timeline">
+            <div class="timeline-item"><span>jul/2018–dez/2018</span><div><h3>Via Bebidas · Operação Ambev</h3><p><strong>Assistente Financeiro</strong></p><p>Consolidei dados financeiros e comerciais e preparei relatórios de metas para apoiar a operação.</p></div></div>
+            <div class="timeline-item"><span>jun/2015–jun/2018</span><div><h3>i9life</h3><p><strong>Analista de Dados</strong></p><p>Automatizei a preparação de indicadores comerciais com SQL, Excel, Python e pandas.</p></div></div>
+            <div class="timeline-item"><span>set/2009–mar/2014</span><div><h3>Banco Santander</h3><p><strong>Assistente de Atendimento PF/PJ</strong></p><p>Atendimento, operações e backoffice, com dois reconhecimentos pela qualidade do atendimento.</p></div></div>
+          </div>
+        </details>
       </div>
     </section>
 
