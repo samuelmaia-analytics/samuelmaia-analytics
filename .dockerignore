@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Version control and local tools
+.git
+.github
+.idea
+.venv
+.streamlit
+__pycache__
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.coverage
+coverage.xml
+*.egg-info
+tmp-*
+
+# Generated runtime state
+data/observability/events.jsonl
+data/processed/history
+data/processed/portfolio_snapshot.json
+data/processed/repository_registry_snapshot.json
+data/processed/semantic_metrics_snapshot.json
+data/warehouse/*.db
+
+# Private notes
+repo-review.private.md
+repo-review.private

@@ -24,12 +24,15 @@ Generated outputs:
 ## Run the API
 
 ```powershell
+$env:PORTFOLIO_ENV="dev"
 python -m uvicorn services.api.main:app --reload
 ```
 
-Protected endpoints require:
+In this local `dev` mode, protected endpoints accept the demo key:
 
 `X-API-Key: portfolio-demo-key`
+
+The demo key is public. Without `PORTFOLIO_ENV="dev"`, the API refuses it, and protected endpoints only accept keys set in `PORTFOLIO_SERVICE_API_KEYS`, with their access in `PORTFOLIO_SERVICE_API_KEY_SCOPES`, or JWT mode.
 
 ## Run the Streamlit App
 
@@ -68,10 +71,10 @@ If you want bearer-token auth instead of API key auth for protected endpoints:
 
 ```powershell
 $env:PORTFOLIO_JWT_ENABLED="true"
-$env:PORTFOLIO_JWT_SECRET="replace-with-a-32-char-minimum-secret"
+$env:PORTFOLIO_JWT_SECRET=python -c "import secrets; print(secrets.token_urlsafe(48))"
 ```
 
-The JWT secret must be at least 32 characters.
+The JWT secret must be at least 32 characters. The example value published in this repository is refused.
 
 ## Optional GenAI Provider Mode
 

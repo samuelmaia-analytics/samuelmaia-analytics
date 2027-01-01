@@ -45,7 +45,7 @@ def require_api_key(
     x_api_key: str | None = Header(default=None, alias="X-API-Key"),
 ) -> str:
     settings = get_settings()
-    valid_keys: Iterable[str] = settings.service_api_keys
+    valid_keys: Iterable[str] = settings.active_api_keys
     if x_api_key not in valid_keys:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
@@ -81,13 +81,19 @@ def _authenticate_request(
     settings = get_settings()
     if settings.jwt_enabled and authorization:
         token = _extract_bearer_token(authorization)
-        claims = jwt.decode(
-            token,
-            settings.jwt_secret,
-            algorithms=["HS256"],
-            issuer=settings.jwt_issuer,
-            audience=settings.jwt_audience,
-        )
+        try:
+            claims = jwt.decode(
+                token,
+                settings.jwt_secret,
+                algorithms=["HS256"],
+                issuer=settings.jwt_issuer,
+                audience=settings.jwt_audience,
+            )
+        except jwt.PyJWTError as exc:
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Invalid or expired bearer token.",
+            ) from exc
         client_id = claims.get("sub", "jwt-client")
         _rate_limiter.check(client_id)
         scopes = tuple(claims.get("scopes", []))
