@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Portfólio de Samuel Maia em Engenharia de Dados. Governed Analytics Platform, projeto principal, seguido de Governed AI Foundry e Azure Databricks Governed Lakehouse." />
-  <meta property="og:title" content="Samuel Maia | Data Engineer | Analytics Engineering at Avanade | Cloud &amp; Lakehouse | Data Governance | Applied AI" />
-  <meta property="og:description" content="Explore o Governed Analytics Platform, projeto principal, o Governed AI Foundry e o Azure Databricks Governed Lakehouse." />
+  <meta name="description" content="Portfólio de Samuel Maia em Engenharia de Dados: projetos de qualidade, governança, Lakehouse e IA aplicada, com evidências e limites de cada um." />
+  <meta property="og:title" content="Samuel Maia | Engenharia de Dados, governança e IA aplicada" />
+  <meta property="og:description" content="Projetos pessoais com evidências e limites: Governed Analytics Platform, Azure Databricks Governed Lakehouse e Governed AI Foundry." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.samuelmaia-analytics.com.br/" />
-  <link rel="canonical" href="https://www.samuelmaia-analytics.com.br/" />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/256553462?s=1200&v=4" />
   <meta name="twitter:card" content="summary_large_image" />
-  <title>Samuel Maia | Data Engineer | Analytics Engineering at Avanade | Cloud &amp; Lakehouse | Data Governance | Applied AI</title>
+  <link rel="canonical" href="https://www.samuelmaia-analytics.com.br/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://www.samuelmaia-analytics.com.br/" />
+  <link rel="alternate" hreflang="en" href="https://www.samuelmaia-analytics.com.br/en.html" />
+  <title>Samuel Maia | Engenharia de Dados, governança e IA aplicada</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#inicio">Samuel Maia</a>
       <nav aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#stack">Stack</a>
         <a href="#projetos">Projetos</a>
+        <a href="#evidencias">Evidências</a>
+        <a href="#competencias">Competências</a>
         <a href="#trajetoria">Trajetória</a>
         <a href="#contato">Contato</a>
       </nav>
+      <a class="lang-link" href="en.html" hreflang="en" lang="en">English</a>
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
     <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div class="hero-copy-wrap">
@@ -39,66 +43,33 @@
             <span class="status-dot"></span>
             <span>Avanade · Analyst, Data Engineering</span>
           </div>
-          <p class="eyebrow">Data Engineer | Analytics Engineering at Avanade | Cloud &amp; Lakehouse | Data Governance | Applied AI</p>
+          <p class="eyebrow">Analytics Engineering · Cloud e Lakehouse · Governança de Dados</p>
           <h1>Engenharia de Dados com governança e IA aplicada.</h1>
-          <p class="hero-copy">Trabalho com Engenharia de Dados na Avanade. Nos meus projetos pessoais, trato de qualidade, rastreabilidade, publicação controlada e IA aplicada.</p>
-
+          <p class="hero-copy">Trabalho com Engenharia de Dados na Avanade desde outubro de 2026. Nos meus projetos pessoais, investigo como um pipeline pode mostrar de onde veio um dado, se ele passou nas verificações e por que foi liberado ou retido.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projetos">Ver projetos</a>
             <a class="btn btn-secondary" href="assets/Samuel_Maia_Curriculo.pdf" download="Samuel_Maia_Curriculo.pdf">Baixar currículo</a>
-            <a class="btn btn-secondary" href="https://github.com/samuelmaia-analytics" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn btn-secondary" href="https://github.com/samuelmaia-analytics">GitHub</a>
           </div>
-
           <div class="quick-links">
-            <a href="https://www.linkedin.com/in/samuelmaia-analytics/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/samuelmaia-analytics/">LinkedIn</a>
             <a href="mailto:samuelmaia.carreira@gmail.com">E-mail</a>
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Resumo técnico">
+        <aside class="hero-card" aria-label="Projeto principal">
           <div class="hero-card-top">
-            <span class="mini-label">Projeto âncora</span>
+            <span class="mini-label">Projeto principal</span>
             <strong>Governed Analytics Platform</strong>
           </div>
-          <div class="metric-grid">
-            <div><span>Pipeline</span><strong>Bronze → Gold</strong></div>
-            <div><span>Qualidade</span><strong>Publication Gate</strong></div>
-            <div><span>Contratos</span><strong>Data Contracts</strong></div>
-            <div><span>Rastreabilidade</span><strong>Data Lineage</strong></div>
-          </div>
-          <div class="chips">
-            <span>Python</span><span>SQL</span><span>dbt</span><span>DuckDB</span><span>Data Quality</span><span>TF-IDF · RAG</span><span>IA generativa</span>
-          </div>
+          <p class="hero-card-copy">O que acontece com um dado antes de chegar ao relatório:</p>
+          <ol class="gate-steps">
+            <li><strong>Contratos</strong><span>O formato é o esperado?</span></li>
+            <li><strong>Qualidade</strong><span>Os valores passam nas checagens?</span></li>
+            <li><strong>Privacidade</strong><span>Há risco em publicar?</span></li>
+            <li class="gate"><strong>Publication Gate</strong><span>Publica ou bloqueia, com o motivo registrado</span></li>
+          </ol>
         </aside>
-      </div>
-    </section>
-
-    <section id="sobre" class="section">
-      <div class="container split">
-        <div>
-          <p class="section-kicker">Sobre</p>
-          <h2>Dados prontos para decisão, não apenas para armazenamento.</h2>
-        </div>
-        <div class="prose">
-          <p>Trabalho na <strong>Avanade</strong> como <strong>Analyst, Data Engineering</strong>, desde <strong>out/2026</strong>, com pipelines ETL/ELT, modelagem, qualidade e governança.</p>
-          <p>Antes, entre <strong>ago/2022 e set/2026</strong>, atuei na <strong>Samuel Maia Analytics</strong> como <strong>Analytics Engineer | Data &amp; BI Consultant</strong>. Minha trajetória passa por operações, BI e Analytics Engineering.</p>
-          <p>No trabalho, valorizo comunicação clara com times técnicos e de negócio, autonomia, documentação objetiva e decisões baseadas em evidência, com limites e riscos declarados.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="stack" class="section section-alt">
-      <div class="container">
-        <p class="section-kicker">Stack principal</p>
-        <h2>Ferramentas alinhadas ao ciclo completo do dado.</h2>
-        <div class="stack-grid">
-          <article><span class="stack-num">01</span><h3>Data Engineering</h3><p>Python · SQL · PySpark · Spark SQL · Delta Lake · Lakehouse · em testes pontuais: Azure Databricks (Jobs, Unity Catalog Volumes), Snowflake e Microsoft Fabric (Lakehouse, notebooks)</p></article>
-          <article><span class="stack-num">02</span><h3>Analytics Engineering</h3><p>dbt · DuckDB · PostgreSQL · ETL/ELT · modelagem dimensional · Raw/Bronze/Silver/Gold</p></article>
-          <article><span class="stack-num">03</span><h3>Qualidade & Governança</h3><p>Contratos e testes de dados · Data Quality · Data Lineage · reconciliação por grão · Quarantine · Publication Gate · LGPD · HMAC-SHA-256 · histórico de execuções e alertas</p></article>
-          <article><span class="stack-num">04</span><h3>DevSecOps &amp; Cloud</h3><p>Gestão de repositórios no GitHub (regras de branch, CODEOWNERS, revisão por PR e GitHub App) · CI/CD com GitHub Actions · Gitleaks · pip-audit · Dependabot · commits e releases assinados · Docker · pytest · Playwright · Ruff · mypy · Azure e AWS</p></article>
-          <article><span class="stack-num">05</span><h3>IA &amp; Machine Learning</h3><p>RAG com citações e abstenção · TF-IDF · MCP · governança de agentes · controle de custo e tokens · Azure AI Foundry com Entra ID e RBAC (piloto privado) · scikit-learn · XGBoost · MLflow</p></article>
-          <article><span class="stack-num">06</span><h3>Automação &amp; Aplicações</h3><p>FastAPI · REST e GraphQL · n8n · Prefect · Streamlit · Power BI · DAX · Direct Lake (teste pontual)</p></article>
-        </div>
       </div>
     </section>
 
@@ -107,19 +78,19 @@
         <div class="section-head">
           <div>
             <p class="section-kicker">Projetos em destaque</p>
-            <h2>Plataformas de dados, governança e IA aplicada.</h2>
-            <p>Projetos pessoais, independentes da Avanade e de seus clientes.</p>
+            <h2>Três problemas de dados, três decisões técnicas.</h2>
+            <p>Projetos individuais, independentes da Avanade e de seus clientes.</p>
           </div>
-          <a class="text-link" href="https://github.com/samuelmaia-analytics?tab=repositories" target="_blank" rel="noreferrer">Ver todos no GitHub →</a>
+          <a class="text-link" href="https://github.com/samuelmaia-analytics?tab=repositories">Ver todos no GitHub →</a>
         </div>
 
         <article class="project-card featured">
           <div class="project-media">
-            <a class="app-preview" href="https://governed-analytics-platform.streamlit.app/revenue-analytics" target="_blank" rel="noreferrer">
+            <a class="app-preview" href="https://governed-analytics-platform.streamlit.app/revenue-analytics">
               <img src="assets/gap-painel.webp" width="1100" height="854" alt="Página Receita e entregas do GAP: GMV de R$ 15,79 milhões, 98.353 pedidos e gráfico de GMV por mês." />
               <span>Abrir esta página do painel</span>
             </a>
-            <div class="project-visual lakehouse-visual" aria-label="Fluxo Governed Analytics Platform">
+            <div class="project-visual lakehouse-visual" role="img" aria-label="Fluxo do GAP: Raw, Bronze, Silver, Gold e Publication Gate">
               <div class="flow-node">Raw</div><div class="flow-line"></div>
               <div class="flow-node">Bronze</div><div class="flow-line"></div>
               <div class="flow-node">Silver</div><div class="flow-line"></div>
@@ -128,15 +99,14 @@
             </div>
           </div>
           <div class="project-body">
-            <div class="project-meta">Python · SQL · dbt · DuckDB · Data Contracts · Data Quality</div>
-            <h3>Governed Analytics Platform | 2026</h3>
-            <p>Uma análise só é confiável quando se sabe a origem, a qualidade e a autorização de uso dos dados. O GAP verifica isso dentro do pipeline e registra uma decisão auditável antes do consumo, com contratos, testes, linhagem e Publication Gate. As páginas de receita, vendedores e retenção usam totais reais agregados da Olist, sem linhas individuais nem grupos com menos de 10 registros. Em 29 e 30/12/2026, quatro execuções locais do n8n demonstraram checagens de qualidade, interrupção por falha e separação de 50 linhas com defeitos na Quarantine.</p>
-            <p class="project-result">Em 30/12/2026, repeti o cálculo dos totais no Snowflake e no Microsoft Fabric, com 99.441 pedidos e 112.650 itens públicos da Olist. Os valores por mês e região e por estado ficaram iguais aos aprovados. Foram testes pontuais: o pipeline roda localmente, e Azure e AWS são arquiteturas de referência.</p>
+            <div class="project-meta">Python · SQL · dbt · DuckDB · PostgreSQL</div>
+            <h3>Governed Analytics Platform (GAP)</h3>
+            <p>Quando qualidade e privacidade são conferidas fora do pipeline, um dado inconsistente pode chegar ao relatório sem que ninguém saiba por quê. Construí o GAP para equipes de dados que precisam explicar essa decisão: o Publication Gate registra se o dado foi aprovado, precisa de revisão ou foi bloqueado.</p>
+            <p class="project-result">Para testar a reação a falhas, incluí 50 defeitos de propósito em um arquivo. O pipeline separou as 50 linhas na quarentena e processou o restante.</p>
+            <p class="project-limit"><strong>Limite:</strong> o pipeline roda localmente. Azure e AWS são arquiteturas de referência.</p>
             <div class="card-actions">
-              <a href="https://governed-analytics-platform.streamlit.app/" target="_blank" rel="noreferrer">Ver aplicação</a>
-              <a href="https://governed-analytics-platform.streamlit.app/snowflake-explorer" target="_blank" rel="noreferrer">Teste no Snowflake</a>
-              <a href="https://governed-analytics-platform.streamlit.app/microsoft-fabric" target="_blank" rel="noreferrer">Teste no Fabric</a>
-              <a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://governed-analytics-platform.streamlit.app/">Ver aplicação</a>
+              <a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public">Código</a>
             </div>
             <p class="app-note">O painel usa hospedagem gratuita e costuma levar cerca de 10 segundos para abrir. Às vezes demora mais.</p>
           </div>
@@ -145,84 +115,115 @@
         <div class="projects-grid">
           <article class="project-card">
             <div class="project-body">
-              <div class="project-meta">Azure AI Foundry · GPT-4.1 Mini · Agents · Responses API · RAG · MCP</div>
-              <h3>Governed AI Foundry | 2026</h3>
-              <p>Assistente RAG para governança de dados que cita as fontes e se abstém quando não há evidência. A demonstração pública funciona offline, com dados sintéticos. A integração com Azure AI Foundry foi validada em um piloto privado, com Entra ID e RBAC.</p>
+              <div class="project-meta">PySpark · Delta Lake · Databricks</div>
+              <h3>Azure Databricks Governed Lakehouse</h3>
+              <p>Um join sem granularidade definida multiplica linhas e distorce a análise sem gerar erro. Separei pedidos e itens em fatos distintos e agreguei os itens antes do join. Só dados aprovados pelo Publication Gate chegam à Silver.</p>
+              <p class="project-result">Na base pública completa do Instacart, 33.819.106 ocorrências de produtos foram reconciliadas sem perdas nem multiplicações.</p>
+              <p class="project-limit"><strong>Limite:</strong> a base completa rodou só localmente. No Databricks, as execuções foram manuais, com dados sintéticos.</p>
               <div class="card-actions">
-                <a href="https://github.com/samuelmaia-analytics/governed-ai-foundry" target="_blank" rel="noreferrer">Ver demonstração offline</a>
+                <a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse">Código e documentação</a>
               </div>
             </div>
           </article>
 
           <article class="project-card">
             <div class="project-body">
-              <div class="project-meta">Databricks · PySpark · Delta Lake · Publication Gate</div>
-              <h3>Azure Databricks Governed Lakehouse | 2026</h3>
-              <p>Lakehouse em PySpark e Delta Lake, com quarentena, Publication Gate, linhagem e modelo dimensional. A base completa, com 33.819.106 ocorrências de produtos em pedidos, foi reconciliada localmente, sem perdas. O pipeline também rodou no Azure Databricks e no Databricks Free Edition, em execuções manuais com dados sintéticos. Em 30/12/2026, o CI aprovou 568 testes com dados sintéticos e 43 de navegador. O dashboard ganhou indicadores e notas mais legíveis, e os diagramas passaram a seguir evidências do código. As execuções em nuvem continuam manuais, sem agendamento.</p>
+              <div class="project-meta">Python · RAG · TF-IDF · MCP</div>
+              <h3>Governed AI Foundry</h3>
+              <p>Uma resposta de IA sem fonte não ajuda quem precisa justificar uma regra de dados. Este assistente responde com o trecho original, mostra arquivo, linhas e hash, e se abstém quando a base não sustenta a resposta.</p>
+              <p class="project-result">O assistente só lê. Ele não grava, não executa SQL e não decide sobre publicação.</p>
+              <p class="project-limit"><strong>Limite:</strong> a demonstração pública usa um contrato fictício e não tem modelo de linguagem. A integração com Azure AI Foundry foi testada em piloto privado.</p>
               <div class="card-actions">
-                <a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://github.com/samuelmaia-analytics/governed-ai-foundry">Código e demonstração</a>
               </div>
             </div>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section class="section section-alt">
-      <div class="container">
-        <p class="section-kicker">Projetos complementares</p>
-        <article class="project-card">
-          <div class="project-body">
-            <div class="project-meta">Python · SQL · DuckDB · Streamlit · Pipefy API</div>
-            <h3>Central de Automação e Operações | 2026</h3>
-            <p>Central analítica integrada ao Pipefy por API GraphQL. Reúne SLA, backlog e alertas para mostrar demandas vencidas ou sem responsável. Tem modo de demonstração.</p>
-            <div class="card-actions">
-              <a href="https://central-automacao-operacoes.streamlit.app/" target="_blank" rel="noreferrer">Demo</a>
-              <a href="https://github.com/samuelmaia-analytics/central-automacao-operacoes" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
-        <div class="compact-grid">
-          <a href="https://github.com/samuelmaia-analytics/aws-serverless-access-counter" target="_blank" rel="noreferrer"><strong>Contador de Acessos Serverless na AWS</strong><span>Projeto em grupo · CloudFront · S3 · Lambda · DynamoDB</span></a>
-          <a href="https://github.com/samuelmaia-analytics/churn-prediction" target="_blank" rel="noreferrer"><strong>Churn Prediction Data Product</strong><span>scikit-learn · features · inferência · drift PSI/KS</span></a>
-          <a href="https://github.com/samuelmaia-analytics/revenue-intelligence-platform-suite" target="_blank" rel="noreferrer"><strong>Revenue Intelligence Platform</strong><span>Métricas governadas · Prefect · Pandera · observabilidade</span></a>
+        <h3 class="sub-head">Outros projetos</h3>
+        <div class="compact-grid four">
+          <a href="https://github.com/samuelmaia-analytics/central-automacao-operacoes"><strong>Central de Automação e Operações</strong><span>SLA, backlog e alertas a partir do Pipefy, via GraphQL</span></a>
+          <a href="https://github.com/samuelmaia-analytics/churn-prediction"><strong>Churn Prediction</strong><span>Priorização de clientes e monitoramento de drift</span></a>
+          <a href="https://github.com/samuelmaia-analytics/revenue-intelligence-platform-suite"><strong>Revenue Intelligence</strong><span>Métricas de receita e retenção com definições únicas</span></a>
+          <a href="https://github.com/samuelmaia-analytics/aws-serverless-access-counter"><strong>Contador de acessos na AWS</strong><span>Trabalho em grupo do AWS re/Start</span></a>
         </div>
       </div>
     </section>
 
-    <section id="trajetoria" class="section">
+    <section id="evidencias" class="section section-alt">
+      <div class="container">
+        <p class="section-kicker">Evidências</p>
+        <h2>O que já foi executado, onde e com quais dados.</h2>
+        <p class="section-intro">Cada linha descreve uma execução com data, não uma operação contínua.</p>
+        <div class="evidence-wrap" tabindex="0" role="region" aria-label="Tabela de evidências">
+          <table class="evidence">
+            <thead><tr><th scope="col">Onde</th><th scope="col">Dados</th><th scope="col">Resultado</th><th scope="col">Registro</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Microsoft Fabric<small>30/12/2026</small></th><td>Reais e públicos (Olist)</td><td>Totais por mês, região e estado e medidas do Power BI iguais aos do GAP</td><td><a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public/blob/main/fabric/evidence/olist_evidence.json" aria-label="6 verificações no Microsoft Fabric">6 verificações</a></td></tr>
+              <tr><th scope="row">Snowflake<small>30/12/2026</small></th><td>Reais e públicos (Olist)</td><td>Totais iguais aos do GAP; o perfil de leitura não acessa linhas individuais</td><td><a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public/blob/main/sql/snowflake/evidence/olist_evidence.json" aria-label="8 verificações no Snowflake">8 verificações</a></td></tr>
+              <tr><th scope="row">Azure Databricks<small>27/12/2026</small></th><td>Sintéticos</td><td>O Gate recusou dados com erro e a repetição não duplicou registros</td><td><a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse/blob/main/docs/databricks_execution.md" aria-label="7 verificações no Azure Databricks">7 verificações</a></td></tr>
+              <tr><th scope="row">Spark local<small>27/12/2026</small></th><td>Reais e públicos (Instacart)</td><td>3.421.083 pedidos processados, com a origem rastreada até os arquivos</td><td><a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse/blob/main/docs/lineage.md" aria-label="Linhagem da execução local no Spark">Linhagem</a></td></tr>
+              <tr><th scope="row">n8n local<small>29 e 30/12/2026</small></th><td>Reais e públicos (Olist)</td><td>Parou sem o arquivo de pedidos e quando uma checagem de qualidade falhou</td><td><a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public/blob/main/workflows/n8n/local/evidence/executions.json" aria-label="4 execuções no n8n local">4 execuções</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="competencias" class="section">
+      <div class="container">
+        <p class="section-kicker">Competências</p>
+        <h2>Organizadas por onde pratiquei.</h2>
+        <div class="stack-grid">
+          <article><h3>Engenharia de dados</h3><p>Python, SQL, PySpark, Delta Lake, dbt, DuckDB, PostgreSQL e modelagem dimensional</p><span class="where">Projetos</span></article>
+          <article><h3>Qualidade e governança</h3><p>Contratos de dados, testes de qualidade, linhagem, reconciliação, quarentena e controle de publicação</p><span class="where">Projetos</span></article>
+          <article><h3>Nuvem</h3><p>Microsoft Fabric, Power BI, DAX e Snowflake com dados públicos reais; Azure Databricks e Azure AI Foundry com dados sintéticos; AWS em trabalho de grupo</p><span class="where">Execuções pontuais</span></article>
+          <article><h3>IA e machine learning</h3><p>RAG com citação e abstenção, MCP, scikit-learn, XGBoost e MLflow</p><span class="where">Projetos</span></article>
+          <article><h3>Governança de agentes de IA</h3><p>Regras em AGENTS.md, permissões, agentes com escopo definido, criação e auditoria de skills</p><span class="where">Ambiente próprio</span></article>
+          <article><h3>Testes, entrega e aplicações</h3><p>GitHub Actions, pytest, Playwright, Ruff, mypy, Docker, Gitleaks, Streamlit, FastAPI, GraphQL, n8n e Prefect</p><span class="where">Projetos</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trajetoria" class="section section-alt">
       <div class="container">
         <p class="section-kicker">Trajetória</p>
-        <h2>Evolução de BI e Analytics para Engenharia de Dados.</h2>
+        <h2>De operações e BI para Engenharia de Dados.</h2>
         <div class="timeline">
           <div class="timeline-item current"><span>out/2026–atual</span><div><h3>Avanade</h3><p><strong>Analyst, Data Engineering</strong></p><p>Pipelines ETL/ELT, plataformas de dados, qualidade, governança e automação.</p></div></div>
-          <div class="timeline-item"><span>ago/2022–set/2026</span><div><h3>Samuel Maia Analytics</h3><p><strong>Analytics Engineer | Data &amp; BI Consultant</strong></p><p>Pipelines, modelos dimensionais e aplicações analíticas com Python, SQL, dbt, DuckDB, PostgreSQL, Power BI e Streamlit.</p></div></div>
-          <div class="timeline-item"><span>mar/2019–mar/2021</span><div><h3>Piauí Consult · O Boticário (franquia regional) e Piauí Eletro</h3><p><strong>Assistente de TI | Dados, BI e Automação</strong></p><p>Implantei o OCS Inventory em uma operação com unidades em todo o Piauí, que não tinha controle automatizado de TI. Com equipamentos e programas instalados reunidos em um só lugar, estimo que o tempo de localização e conferência do inventário caiu cerca de 80%. Integrei dados de PDV, ERP e inventário e automatizei indicadores.</p></div></div>
-          <div class="timeline-item"><span>jul/2018–dez/2018</span><div><h3>Via Bebidas · Operação Ambev</h3><p><strong>Assistente Financeiro | Indicadores e Análise Comercial</strong></p><p>Consolidei dados financeiros e comerciais e preparei relatórios de metas para apoiar a operação.</p></div></div>
+          <div class="timeline-item"><span>ago/2022–set/2026</span><div><h3>Samuel Maia Analytics</h3><p><strong>Analytics Engineer / Data &amp; BI Consultant</strong></p><p>Pipelines, modelos dimensionais e aplicações analíticas com Python, SQL, dbt, DuckDB, PostgreSQL, Power BI e Streamlit.</p></div></div>
+          <div class="timeline-item"><span>mar/2019–mar/2021</span><div><h3>Piauí Consult · O Boticário (franquia regional) e Piauí Eletro</h3><p><strong>Assistente de TI</strong></p><p>Implantei o OCS Inventory em uma operação com unidades em todo o Piauí, que não tinha controle automatizado de TI. Com equipamentos e programas instalados reunidos em um só lugar, estimo que o tempo de localização e conferência do inventário caiu cerca de 80%. Integrei dados de PDV, ERP e inventário e automatizei indicadores.</p></div></div>
+          <div class="timeline-item"><span>jul/2018–dez/2018</span><div><h3>Via Bebidas · Operação Ambev</h3><p><strong>Assistente Financeiro</strong></p><p>Consolidei dados financeiros e comerciais e preparei relatórios de metas para apoiar a operação.</p></div></div>
           <div class="timeline-item"><span>jun/2015–jun/2018</span><div><h3>i9life</h3><p><strong>Analista de Dados</strong></p><p>Automatizei a preparação de indicadores comerciais com SQL, Excel, Python e pandas.</p></div></div>
-          <div class="timeline-item"><span>set/2009–mar/2014</span><div><h3>Banco Santander</h3><p><strong>Assistente de Atendimento PF/PJ | Backoffice e Operações</strong></p><p>Atendimento, operações e backoffice, com dois reconhecimentos pela qualidade do atendimento.</p></div></div>
+          <div class="timeline-item"><span>set/2009–mar/2014</span><div><h3>Banco Santander</h3><p><strong>Assistente de Atendimento PF/PJ</strong></p><p>Atendimento, operações e backoffice, com dois reconhecimentos pela qualidade do atendimento.</p></div></div>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section id="formacao" class="section">
       <div class="container split">
         <div>
           <p class="section-kicker">Formação</p>
           <h2>Negócio, dados, inteligência artificial e cloud.</h2>
         </div>
         <div class="education-list">
-          <div><strong>Pós-graduação lato sensu em Inteligência Artificial</strong><span>Gran Cursos · em andamento</span></div>
-          <div><strong>Pós-graduação lato sensu em Arquitetura e Projetos de Cloud Computing</strong><span>Gran Cursos · em andamento</span></div>
+          <div><strong>Pós-graduação em Inteligência Artificial</strong><span>Gran Cursos · em andamento</span></div>
+          <div><strong>Pós-graduação em Arquitetura e Projetos de Cloud Computing</strong><span>Gran Cursos · em andamento</span></div>
           <div><strong>Pós-graduação em Inovação e Transformação Digital</strong><span>Gran Centro Universitário · concluída em out/2026</span></div>
           <div><strong>Pós-graduação em Ciência de Dados</strong><span>Gran Centro Universitário · concluída em abr/2026</span></div>
           <div><strong>Bacharelado em Administração</strong><span>FAEL · concluído em 2024</span></div>
           <div><strong>Inglês</strong><span>C2 em teste on-line goFLUENT de compreensão, leitura, gramática e vocabulário (dez/2026) · conversação em desenvolvimento</span></div>
-          <div><strong>AWS re/Start</strong><span>Escola da Nuvem · 270h · concluído em jul/2026</span></div>
-          <div><strong>Curso: Formação n8n 2026: Automação e Criação de Agentes de IA</strong><span>Udemy · 18,5 horas · concluído em dezembro de 2026</span></div>
-          <div><strong>Curso: Microsoft Fabric - A Formação Completa 2026</strong><span>Udemy · 4 horas · concluído em dezembro de 2026</span></div>
-          <div><strong>Curso preparatório para o exame PL-300 (Power BI)</strong><span>Udemy · 5 horas · concluído em novembro de 2026 (certificado de conclusão do curso, não a certificação oficial da Microsoft)</span></div>
-          <div><strong>Curso preparatório para o exame Databricks Certified Data Engineer Associate</strong><span>Udemy · 13,5 horas · concluído em outubro de 2026 (certificado de conclusão do curso, não a certificação oficial da Databricks)</span></div>
+          <details>
+            <summary>Cursos complementares</summary>
+            <p>Certificados de conclusão de curso, não certificações oficiais da Microsoft, da Databricks ou da AWS.</p>
+            <ul>
+              <li>AWS re/Start, Escola da Nuvem, 270 h, jul/2026</li>
+              <li>Formação n8n 2026: Automação e Criação de Agentes de IA, Udemy, 18,5 h, dez/2026</li>
+              <li>Microsoft Fabric: A Formação Completa 2026, Udemy, 4 h, dez/2026</li>
+              <li>Preparatório para o exame PL-300 (Power BI), Udemy, 5 h, nov/2026</li>
+              <li>Preparatório para o exame Databricks Certified Data Engineer Associate, Udemy, 13,5 h, out/2026</li>
+            </ul>
+          </details>
         </div>
       </div>
     </section>
@@ -231,13 +232,13 @@
       <div class="container contact-card">
         <div>
           <p class="section-kicker">Contato</p>
-          <h2>Contato profissional e networking.</h2>
+          <h2>Vamos conversar sobre dados.</h2>
           <p>Fortaleza, CE · Brasil</p>
         </div>
         <div class="contact-actions">
           <a class="btn btn-primary" href="mailto:samuelmaia.carreira@gmail.com">E-mail</a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/samuelmaia-analytics/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a class="btn btn-secondary" href="https://github.com/samuelmaia-analytics" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/samuelmaia-analytics/">LinkedIn</a>
+          <a class="btn btn-secondary" href="https://github.com/samuelmaia-analytics">GitHub</a>
         </div>
       </div>
     </section>
@@ -246,7 +247,7 @@
   <footer>
     <div class="container footer-wrap">
       <span>Samuel Maia · Engenheiro de Dados</span>
-      <span>Databricks · PySpark · Python · Azure AI Foundry · DevSecOps · Data Governance</span>
+      <span>Os projetos são pessoais e não representam entregas da Avanade ou de seus clientes.</span>
     </div>
   </footer>
 </body>
