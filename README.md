@@ -1,8 +1,10 @@
 # Samuel Maia
 
-**Data Engineer | Analytics Engineering at Avanade | Cloud & Lakehouse | Data Governance | Applied AI**
+**Português** · [English](README.en.md)
 
-Trabalho com Engenharia de Dados na Avanade desde outubro de 2026, como Analyst, Data Engineering. Nos projetos pessoais abaixo, investigo como um pipeline pode mostrar de onde veio um dado, se ele passou nas verificações e por que foi liberado ou retido. Desenvolvi os três destaques sozinho, com apoio de IA. Eles são independentes da Avanade e de seus clientes.
+**Engenharia de Dados | Analytics Engineering na Avanade | Cloud e Lakehouse | Governança de Dados | IA Aplicada**
+
+Trabalho com Engenharia de Dados na Avanade desde outubro de 2026, como Analyst, Data Engineering. Nos projetos pessoais abaixo, investigo como um pipeline pode mostrar de onde veio um dado, se ele passou nas verificações e por que foi liberado ou retido. Os três destaques são projetos individuais, independentes da Avanade e de seus clientes.
 
 [Portfólio](https://www.samuelmaia-analytics.com.br/) · [LinkedIn](https://www.linkedin.com/in/samuelmaia-analytics/) · [Currículo em PDF](https://www.samuelmaia-analytics.com.br/assets/Samuel_Maia_Curriculo.pdf) · [E-mail](mailto:samuelmaia.carreira@gmail.com)
 
@@ -62,9 +64,5 @@ A demonstração pública roda offline, com um contrato fictício. Testei a inte
 - Pós-graduações em Inteligência Artificial e em Arquitetura e Projetos de Cloud Computing, Gran Cursos, em andamento
 - Bacharelado em Administração, FAEL, 2024
 - AWS re/Start, Escola da Nuvem, 270 h, 2026
-
-## English summary
-
-I work in Data Engineering at Avanade (Analyst, Data Engineering). My personal projects, independent of Avanade and its clients, look at how a pipeline can show where data came from, whether it passed its checks and why it was released or held back. They include a governed analytics platform whose totals I reproduced in Snowflake and Microsoft Fabric in one-time tests, a PySpark and Delta Lake lakehouse also run manually on Azure Databricks with synthetic data, and a RAG assistant that cites its sources or declines to answer.
 
 **Fortaleza, CE, Brasil**
