@@ -41,7 +41,7 @@ A join without a defined grain multiplies rows and distorts the analysis without
 An AI answer without a source does not help someone who has to justify a data rule. This assistant cites the file, the lines and the hash of the passage it used, and declines to answer when the source does not support a reply.
 
 - **Safety:** it only reads. It does not run SQL, write or publish.
-- **Limit:** the public demo uses a fictional contract and has no language model. I tested the integration with Azure AI Foundry and Microsoft Entra ID in a private pilot.
+- **Limit:** the public demo uses 8 fictional documents and has no language model. Across 30 assessed questions, it found the right document in 16 of the 20 with an answer and abstained in 6 of the 10 without one. I tested the integration with Azure AI Foundry and Microsoft Entra ID in a private pilot.
 
 `Python` `RAG` `TF-IDF` `MCP`
 

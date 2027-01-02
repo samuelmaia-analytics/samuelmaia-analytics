@@ -41,7 +41,7 @@ Um join sem granularidade definida multiplica linhas e distorce a análise sem g
 Uma resposta de IA sem fonte não ajuda quem precisa justificar uma regra de dados. Este assistente cita o arquivo, as linhas e o hash do trecho usado e se abstém quando a base não sustenta a resposta.
 
 - **Segurança:** ele só consulta. Não executa SQL, não grava e não publica.
-- **Limite:** a demonstração pública usa um contrato fictício e não tem modelo de linguagem. Testei a integração com Azure AI Foundry e Microsoft Entra ID em um piloto privado.
+- **Limite:** a demonstração pública usa 8 documentos fictícios e não tem modelo de linguagem. Em 30 perguntas avaliadas, acertou o documento em 16 das 20 com resposta e se absteve em 6 das 10 sem resposta. Testei a integração com Azure AI Foundry e Microsoft Entra ID em um piloto privado.
 
 `Python` `RAG` `TF-IDF` `MCP`
 
