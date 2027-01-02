@@ -25,6 +25,7 @@ Um dado inconsistente pode chegar ao relatório sem que ninguém saiba por quê.
 
 - **Falhas:** incluí 50 defeitos de propósito em um arquivo. O pipeline separou as 50 linhas na quarentena e processou o restante.
 - **Nuvem:** em 30/12/2026, refiz os cálculos no Snowflake e no Microsoft Fabric com 99.441 pedidos reais e públicos da Olist. Os totais ficaram iguais aos do projeto.
+- **Decisão:** uma checagem reprovada bloqueia, mesmo com nota média alta. O custo é parar mais vezes.
 - **Limite:** foi uma execução em cada plataforma. O pipeline roda localmente, e Azure e AWS são arquiteturas de referência.
 
 `Python` `SQL` `dbt` `DuckDB` `PostgreSQL` `Streamlit` · [Ver o aplicativo](https://governed-analytics-platform.streamlit.app/)
@@ -34,6 +35,7 @@ Um dado inconsistente pode chegar ao relatório sem que ninguém saiba por quê.
 Um join sem granularidade definida multiplica linhas e distorce a análise sem gerar erro. Separei pedidos e itens em fatos distintos e agreguei os itens antes do join.
 
 - **Contagem:** na base pública completa do Instacart, 33.819.106 ocorrências de produtos foram reconciliadas sem perdas nem multiplicações.
+- **Decisão:** item repetido interrompe a execução, em vez de ser removido em silêncio. O custo é investigar antes de publicar.
 - **Limite:** a base completa rodou só localmente. No Databricks, as execuções foram manuais, com dados sintéticos.
 
 `PySpark` `Delta Lake` `Databricks` `pytest` `Playwright`
@@ -43,6 +45,7 @@ Um join sem granularidade definida multiplica linhas e distorce a análise sem g
 Uma resposta de IA sem fonte não ajuda quem precisa justificar uma regra de dados. Este assistente cita o arquivo, as linhas e o hash do trecho usado e se abstém quando a base não sustenta a resposta.
 
 - **Segurança:** ele só consulta. Não executa SQL, não grava e não publica.
+- **Decisão:** usei busca por termos, que roda offline e pode ser conferida. O custo é perder perguntas escritas com outras palavras.
 - **Limite:** a demonstração pública usa 8 documentos fictícios e não tem modelo de linguagem. Em 30 perguntas avaliadas, acertou o documento em 16 das 20 com resposta e se absteve em 6 das 10 sem resposta. Testei a integração com Azure AI Foundry e Microsoft Entra ID em um piloto privado.
 
 `Python` `RAG` `TF-IDF` `MCP`
