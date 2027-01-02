@@ -89,27 +89,30 @@
 
         <article class="project-card project-wide">
           <div class="project-body">
+            <div>
             <div class="project-meta">Python · SQL · dbt · DuckDB · PostgreSQL</div>
             <h3>Governed Analytics Platform (GAP)</h3>
-            <p>Quando qualidade e privacidade são conferidas fora do pipeline, um dado inconsistente pode chegar ao relatório sem que ninguém saiba por quê. Construí o GAP para equipes de dados que precisam explicar essa decisão: o Publication Gate registra se o dado foi aprovado, precisa de revisão ou foi bloqueado.</p>
-            <p class="project-result">Para testar a reação a falhas, incluí 50 defeitos de propósito em um arquivo. O pipeline separou as 50 linhas na quarentena e processou o restante.</p>
-            <p class="project-limit"><strong>Limite:</strong> o pipeline roda localmente. Azure e AWS são arquiteturas de referência.</p>
+            <p>Quando qualidade e privacidade são conferidas fora do pipeline, um dado inconsistente pode chegar ao relatório sem que ninguém saiba por quê. Construí o GAP para equipes de dados que precisam explicar essa decisão: o Publication Gate bloqueia, libera com alerta ou libera o dado, e grava o motivo.</p>
             <div class="card-actions">
               <a href="https://governed-analytics-platform.streamlit.app/">Ver aplicação</a>
               <a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public">Código</a>
             </div>
+            </div>
+            <div>
+            <p class="project-result">Para testar a reação a falhas, incluí 50 defeitos de propósito em um arquivo. O pipeline separou as 50 linhas na quarentena e processou o restante.</p>
+            <p class="project-limit"><strong>Limite:</strong> o pipeline roda localmente. Azure e AWS são arquiteturas de referência.</p>
             <p class="app-note">O painel usa hospedagem gratuita e costuma levar cerca de 10 segundos para abrir. Às vezes demora mais.</p>
             <a class="app-preview" href="https://governed-analytics-platform.streamlit.app/revenue-analytics">
               <img src="assets/gap-painel.webp" width="1100" height="854" alt="Página Receita e entregas do GAP: GMV de R$ 15,79 milhões, 98.353 pedidos e gráfico de GMV por mês." />
               <span>Abrir esta página do painel</span>
             </a>
+            </div>
           </div>
           <div class="project-media">
             <figure class="diagram">
-              <p class="drag-hint">Arraste o diagrama para o lado para ver tudo.</p>
-              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagrama: Fluxo do GAP: da origem do dado à decisão de publicar">
-                <img class="anim" src="assets/diagramas/gap-pt.svg" width="960" height="812" loading="lazy" alt="Os arquivos de origem são conferidos, padronizados e reunidos na tabela analítica; linhas rejeitadas vão para a quarentena. Na mesma execução, o pipeline classifica os dados e verifica contratos, regras de negócio, qualidade e privacidade. O Publication Gate avalia cinco critérios em ordem, grava a decisão no PostgreSQL e só então libera ou encerra sem publicar." />
-                <img class="still" src="assets/diagramas/gap-pt-parado.svg" width="960" height="812" loading="lazy" alt="Os arquivos de origem são conferidos, padronizados e reunidos na tabela analítica; linhas rejeitadas vão para a quarentena. Na mesma execução, o pipeline classifica os dados e verifica contratos, regras de negócio, qualidade e privacidade. O Publication Gate avalia cinco critérios em ordem, grava a decisão no PostgreSQL e só então libera ou encerra sem publicar." />
+              <div class="diagram-view">
+                <picture class="anim"><source media="(max-width:620px)" srcset="assets/diagramas/gap-pt-celular.svg" width="420" height="1617" /><img src="assets/diagramas/gap-pt.svg" width="1280" height="760" loading="lazy" alt="Os arquivos de origem são conferidos, padronizados e reunidos; linhas rejeitadas vão para a quarentena. Na mesma execução, o pipeline faz cinco verificações. O Publication Gate avalia cinco condições em ordem, grava a decisão e só então libera ou encerra sem publicar." /></picture>
+                <picture class="still"><source media="(max-width:620px)" srcset="assets/diagramas/gap-pt-parado-celular.svg" width="420" height="1617" /><img src="assets/diagramas/gap-pt-parado.svg" width="1280" height="760" loading="lazy" alt="Os arquivos de origem são conferidos, padronizados e reunidos; linhas rejeitadas vão para a quarentena. Na mesma execução, o pipeline faz cinco verificações. O Publication Gate avalia cinco condições em ordem, grava a decisão e só então libera ou encerra sem publicar." /></picture>
               </div>
               <figcaption><label><input type="checkbox" class="diagram-pause" /> Pausar a animação</label><a href="assets/diagramas/gap-pt.svg" aria-label="Abrir em tamanho maior: Fluxo do GAP: da origem do dado à decisão de publicar">Abrir em tamanho maior</a></figcaption>
             </figure>
@@ -118,21 +121,24 @@
 
         <article class="project-card project-wide">
           <div class="project-body">
+            <div>
             <div class="project-meta">PySpark · Delta Lake · Databricks</div>
             <h3>Azure Databricks Governed Lakehouse</h3>
             <p>Um join sem granularidade definida multiplica linhas e distorce a análise sem gerar erro. Separei pedidos e itens em fatos distintos e agreguei os itens antes do join. Só dados aprovados pelo Publication Gate chegam à Silver.</p>
-            <p class="project-result">Na base pública completa do Instacart, 33.819.106 ocorrências de produtos foram reconciliadas sem perdas nem multiplicações.</p>
-            <p class="project-limit"><strong>Limite:</strong> a base completa rodou só localmente. No Databricks, as execuções foram manuais, com dados sintéticos.</p>
             <div class="card-actions">
               <a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse">Código e documentação</a>
+            </div>
+            </div>
+            <div>
+            <p class="project-result">Na base pública completa do Instacart, 33.819.106 ocorrências de produtos foram reconciliadas sem perdas nem multiplicações.</p>
+            <p class="project-limit"><strong>Limite:</strong> a base completa rodou só localmente. No Databricks, as execuções foram manuais, com dados sintéticos.</p>
             </div>
           </div>
           <div class="project-media">
             <figure class="diagram">
-              <p class="drag-hint">Arraste o diagrama para o lado para ver tudo.</p>
-              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagrama: Lakehouse: agregar os itens antes do join mantém uma linha por pedido">
-                <img class="anim" src="assets/diagramas/lakehouse-pt.svg" width="960" height="800" loading="lazy" alt="Três pedidos e cinco itens. No join direto, os três pedidos viram seis linhas. No projeto, os itens são agregados por pedido antes do join, e o resultado continua com três linhas; o pedido sem itens informados fica com contagem nula. Chaves, linhas, totais e produtos são conferidos antes da gravação. Se algo falha, nenhuma tabela Gold é gravada." />
-                <img class="still" src="assets/diagramas/lakehouse-pt-parado.svg" width="960" height="800" loading="lazy" alt="Três pedidos e cinco itens. No join direto, os três pedidos viram seis linhas. No projeto, os itens são agregados por pedido antes do join, e o resultado continua com três linhas; o pedido sem itens informados fica com contagem nula. Chaves, linhas, totais e produtos são conferidos antes da gravação. Se algo falha, nenhuma tabela Gold é gravada." />
+              <div class="diagram-view">
+                <picture class="anim"><source media="(max-width:620px)" srcset="assets/diagramas/lakehouse-pt-celular.svg" width="420" height="1249" /><img src="assets/diagramas/lakehouse-pt.svg" width="1280" height="740" loading="lazy" alt="Três pedidos e cinco itens. No join direto, os três pedidos viram seis linhas. No projeto, os itens são agregados por pedido antes do join, e o resultado continua com três linhas. Chaves, linhas, totais e produtos são conferidos antes da gravação. Se algo falha, nenhuma tabela Gold é gravada." /></picture>
+                <picture class="still"><source media="(max-width:620px)" srcset="assets/diagramas/lakehouse-pt-parado-celular.svg" width="420" height="1249" /><img src="assets/diagramas/lakehouse-pt-parado.svg" width="1280" height="740" loading="lazy" alt="Três pedidos e cinco itens. No join direto, os três pedidos viram seis linhas. No projeto, os itens são agregados por pedido antes do join, e o resultado continua com três linhas. Chaves, linhas, totais e produtos são conferidos antes da gravação. Se algo falha, nenhuma tabela Gold é gravada." /></picture>
               </div>
               <figcaption><label><input type="checkbox" class="diagram-pause" /> Pausar a animação</label><a href="assets/diagramas/lakehouse-pt.svg" aria-label="Abrir em tamanho maior: Lakehouse: agregar os itens antes do join mantém uma linha por pedido">Abrir em tamanho maior</a></figcaption>
             </figure>
@@ -141,21 +147,24 @@
 
         <article class="project-card project-wide">
           <div class="project-body">
+            <div>
             <div class="project-meta">Python · RAG · TF-IDF · MCP</div>
             <h3>Governed AI Foundry</h3>
             <p>Uma resposta de IA sem fonte não ajuda quem precisa justificar uma regra de dados. Este assistente responde com o trecho original, mostra arquivo, linhas e hash, e se abstém quando a base não sustenta a resposta.</p>
-            <p class="project-result">O assistente só lê. Ele não grava, não executa SQL e não decide sobre publicação.</p>
-            <p class="project-limit"><strong>Limite:</strong> a demonstração pública usa 8 documentos fictícios e não tem modelo de linguagem. Em 30 perguntas avaliadas, acertou o documento em 16 das 20 com resposta e se absteve em 6 das 10 sem resposta. A integração com Azure AI Foundry foi testada em piloto privado.</p>
             <div class="card-actions">
               <a href="https://github.com/samuelmaia-analytics/governed-ai-foundry">Código e demonstração</a>
+            </div>
+            </div>
+            <div>
+            <p class="project-result">O assistente só lê. Ele não grava, não executa SQL e não decide sobre publicação.</p>
+            <p class="project-limit"><strong>Limite:</strong> a demonstração pública usa 8 documentos fictícios e não tem modelo de linguagem. Em 30 perguntas avaliadas, acertou o documento em 16 das 20 com resposta e se absteve em 6 das 10 sem resposta. A integração com Azure AI Foundry foi testada em piloto privado.</p>
             </div>
           </div>
           <div class="project-media">
             <figure class="diagram">
-              <p class="drag-hint">Arraste o diagrama para o lado para ver tudo.</p>
-              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagrama: Foundry: por que o assistente responde, se abstém ou recusa">
-                <img class="anim" src="assets/diagramas/foundry-pt.svg" width="960" height="842" loading="lazy" alt="Uma fonte só entra na base se estiver aprovada, em pasta permitida, sem alteração e sem dado pessoal. Quatro perguntas passam pelas mesmas verificações. A primeira recebe a citação. A segunda cita uma execução que nenhum documento menciona, e o assistente se abstém. A terceira traz um CPF e é recusada antes da busca. A quarta recebe uma citação que não responde à pergunta, um limite conhecido. Em 30 perguntas avaliadas, o documento certo veio primeiro em 16 das 20 com resposta, e o assistente se absteve em 6 das 10 sem resposta. O Publication Gate decide sem consultar o assistente." />
-                <img class="still" src="assets/diagramas/foundry-pt-parado.svg" width="960" height="842" loading="lazy" alt="Uma fonte só entra na base se estiver aprovada, em pasta permitida, sem alteração e sem dado pessoal. Quatro perguntas passam pelas mesmas verificações. A primeira recebe a citação. A segunda cita uma execução que nenhum documento menciona, e o assistente se abstém. A terceira traz um CPF e é recusada antes da busca. A quarta recebe uma citação que não responde à pergunta, um limite conhecido. Em 30 perguntas avaliadas, o documento certo veio primeiro em 16 das 20 com resposta, e o assistente se absteve em 6 das 10 sem resposta. O Publication Gate decide sem consultar o assistente." />
+              <div class="diagram-view">
+                <picture class="anim"><source media="(max-width:620px)" srcset="assets/diagramas/foundry-pt-celular.svg" width="420" height="1367" /><img src="assets/diagramas/foundry-pt.svg" width="1280" height="760" loading="lazy" alt="Um documento só entra na base se estiver aprovado, em pasta permitida, sem alteração e sem dado pessoal. Cada pergunta passa por quatro verificações. O assistente responde com a fonte, se abstém ou recusa. Às vezes cita um trecho que não responde, um limite conhecido. Em 30 perguntas, o documento certo veio primeiro em 16 das 20 com resposta, e ele se absteve em 6 das 10 sem resposta." /></picture>
+                <picture class="still"><source media="(max-width:620px)" srcset="assets/diagramas/foundry-pt-parado-celular.svg" width="420" height="1367" /><img src="assets/diagramas/foundry-pt-parado.svg" width="1280" height="760" loading="lazy" alt="Um documento só entra na base se estiver aprovado, em pasta permitida, sem alteração e sem dado pessoal. Cada pergunta passa por quatro verificações. O assistente responde com a fonte, se abstém ou recusa. Às vezes cita um trecho que não responde, um limite conhecido. Em 30 perguntas, o documento certo veio primeiro em 16 das 20 com resposta, e ele se absteve em 6 das 10 sem resposta." /></picture>
               </div>
               <figcaption><label><input type="checkbox" class="diagram-pause" /> Pausar a animação</label><a href="assets/diagramas/foundry-pt.svg" aria-label="Abrir em tamanho maior: Foundry: por que o assistente responde, se abstém ou recusa">Abrir em tamanho maior</a></figcaption>
             </figure>
