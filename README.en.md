@@ -14,9 +14,11 @@ These are individual projects, independent of Avanade and its clients.
 
 ### [Governed Analytics Platform (GAP)](https://github.com/samuelmaia-analytics/governed-analytics-platform-public/blob/main/README.en.md)
 
-Inconsistent data can reach a report and nobody knows why. In the GAP, contracts, tests and lineage are part of the processing, and the Publication Gate records whether the data was approved, needs review or was blocked.
+Inconsistent data can reach a report and nobody knows why. In the GAP, contracts, tests and lineage are part of the processing, and the Publication Gate blocks the data, releases it with a warning or releases it, and records why.
 
 <picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/assets/diagramas/gap-en-claro-celular.svg">
+  <source media="(max-width: 640px)" srcset="docs/assets/diagramas/gap-en-celular.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/diagramas/gap-en-claro.svg">
   <img src="docs/assets/diagramas/gap-en.svg" alt="GAP flow in four parts: prepare the data, check it in the same run, decide by five criteria in order, and release or stop without publishing." width="840">
 </picture>

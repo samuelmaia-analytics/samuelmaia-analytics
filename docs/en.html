@@ -89,27 +89,30 @@
 
         <article class="project-card project-wide">
           <div class="project-body">
+            <div>
             <div class="project-meta">Python · SQL · dbt · DuckDB · PostgreSQL</div>
             <h3>Governed Analytics Platform (GAP)</h3>
-            <p>When quality and privacy are checked outside the pipeline, inconsistent data can reach a report and nobody knows why. I built the GAP for data teams that need to explain that decision: the Publication Gate records whether the data was approved, needs review or was blocked.</p>
-            <p class="project-result">To test how it reacts to failures, I added 50 defects on purpose to a file. The pipeline set the 50 rows aside in quarantine and processed the rest.</p>
-            <p class="project-limit"><strong>Limit:</strong> the pipeline runs locally. Azure and AWS are reference architectures.</p>
+            <p>When quality and privacy are checked outside the pipeline, inconsistent data can reach a report and nobody knows why. I built the GAP for data teams that need to explain that decision: the Publication Gate blocks the data, releases it with a warning or releases it, and records why.</p>
             <div class="card-actions">
               <a href="https://governed-analytics-platform.streamlit.app/">Open the app</a>
               <a href="https://github.com/samuelmaia-analytics/governed-analytics-platform-public/blob/main/README.en.md">Code</a>
             </div>
+            </div>
+            <div>
+            <p class="project-result">To test how it reacts to failures, I added 50 defects on purpose to a file. The pipeline set the 50 rows aside in quarantine and processed the rest.</p>
+            <p class="project-limit"><strong>Limit:</strong> the pipeline runs locally. Azure and AWS are reference architectures.</p>
             <p class="app-note">The dashboard uses free hosting and usually takes about 10 seconds to open. Sometimes it takes longer.</p>
             <a class="app-preview" href="https://governed-analytics-platform.streamlit.app/revenue-analytics">
               <img src="assets/gap-painel.webp" width="1100" height="854" alt="GAP revenue and deliveries page, in Portuguese: GMV of R$15.79 million, 98,353 orders and a chart of GMV by month." />
               <span>Open this dashboard page</span>
             </a>
+            </div>
           </div>
           <div class="project-media">
             <figure class="diagram">
-              <p class="drag-hint">Drag the diagram sideways to see all of it.</p>
-              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagram: GAP flow: from the source data to the decision to publish">
-                <img class="anim" src="assets/diagramas/gap-en.svg" width="960" height="812" loading="lazy" alt="Source files are checked, standardized and joined into the analytical table; rejected rows go to quarantine. In the same run, the pipeline classifies the data and checks contracts, business rules, quality and privacy. The Publication Gate evaluates five criteria in order, records the decision in PostgreSQL and only then releases the data or ends without publishing." />
-                <img class="still" src="assets/diagramas/gap-en-parado.svg" width="960" height="812" loading="lazy" alt="Source files are checked, standardized and joined into the analytical table; rejected rows go to quarantine. In the same run, the pipeline classifies the data and checks contracts, business rules, quality and privacy. The Publication Gate evaluates five criteria in order, records the decision in PostgreSQL and only then releases the data or ends without publishing." />
+              <div class="diagram-view">
+                <picture class="anim"><source media="(max-width:620px)" srcset="assets/diagramas/gap-en-celular.svg" width="420" height="1617" /><img src="assets/diagramas/gap-en.svg" width="1280" height="760" loading="lazy" alt="Source files are checked, standardized and joined; rejected rows go to quarantine. In the same run, the pipeline makes five checks. The Publication Gate evaluates five conditions in order, records the decision and only then releases the data or stops without publishing." /></picture>
+                <picture class="still"><source media="(max-width:620px)" srcset="assets/diagramas/gap-en-parado-celular.svg" width="420" height="1617" /><img src="assets/diagramas/gap-en-parado.svg" width="1280" height="760" loading="lazy" alt="Source files are checked, standardized and joined; rejected rows go to quarantine. In the same run, the pipeline makes five checks. The Publication Gate evaluates five conditions in order, records the decision and only then releases the data or stops without publishing." /></picture>
               </div>
               <figcaption><label><input type="checkbox" class="diagram-pause" /> Pause the animation</label><a href="assets/diagramas/gap-en.svg" aria-label="Open full size: GAP flow: from the source data to the decision to publish">Open full size</a></figcaption>
             </figure>
@@ -118,21 +121,24 @@
 
         <article class="project-card project-wide">
           <div class="project-body">
+            <div>
             <div class="project-meta">PySpark · Delta Lake · Databricks</div>
             <h3>Azure Databricks Governed Lakehouse</h3>
             <p>A join without a defined grain multiplies rows and distorts the analysis without raising an error. I split orders and items into separate facts and aggregated the items before the join. Only data approved by the Publication Gate reaches Silver.</p>
-            <p class="project-result">With the full public Instacart dataset, 33,819,106 product occurrences were reconciled with no lost or multiplied rows.</p>
-            <p class="project-limit"><strong>Limit:</strong> the full dataset ran only locally. On Databricks, the runs were manual, with synthetic data.</p>
             <div class="card-actions">
               <a href="https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse/blob/main/README.en.md">Code and documentation</a>
+            </div>
+            </div>
+            <div>
+            <p class="project-result">With the full public Instacart dataset, 33,819,106 product occurrences were reconciled with no lost or multiplied rows.</p>
+            <p class="project-limit"><strong>Limit:</strong> the full dataset ran only locally. On Databricks, the runs were manual, with synthetic data.</p>
             </div>
           </div>
           <div class="project-media">
             <figure class="diagram">
-              <p class="drag-hint">Drag the diagram sideways to see all of it.</p>
-              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagram: Lakehouse: aggregating items before the join keeps one row per order">
-                <img class="anim" src="assets/diagramas/lakehouse-en.svg" width="960" height="800" loading="lazy" alt="Three orders and five items. With a direct join, the three orders become six rows. In the project, items are aggregated per order before the join, and the result still has three rows; the order with no item data gets a null count. Keys, rows, totals and products are checked before writing. If anything fails, no Gold table is written." />
-                <img class="still" src="assets/diagramas/lakehouse-en-parado.svg" width="960" height="800" loading="lazy" alt="Three orders and five items. With a direct join, the three orders become six rows. In the project, items are aggregated per order before the join, and the result still has three rows; the order with no item data gets a null count. Keys, rows, totals and products are checked before writing. If anything fails, no Gold table is written." />
+              <div class="diagram-view">
+                <picture class="anim"><source media="(max-width:620px)" srcset="assets/diagramas/lakehouse-en-celular.svg" width="420" height="1249" /><img src="assets/diagramas/lakehouse-en.svg" width="1280" height="740" loading="lazy" alt="Three orders and five items. A direct join turns three orders into six rows. The project aggregates items by order before the join, and the result keeps three rows. Keys, rows, totals and products are checked before writing. If anything fails, no Gold table is written." /></picture>
+                <picture class="still"><source media="(max-width:620px)" srcset="assets/diagramas/lakehouse-en-parado-celular.svg" width="420" height="1249" /><img src="assets/diagramas/lakehouse-en-parado.svg" width="1280" height="740" loading="lazy" alt="Three orders and five items. A direct join turns three orders into six rows. The project aggregates items by order before the join, and the result keeps three rows. Keys, rows, totals and products are checked before writing. If anything fails, no Gold table is written." /></picture>
               </div>
               <figcaption><label><input type="checkbox" class="diagram-pause" /> Pause the animation</label><a href="assets/diagramas/lakehouse-en.svg" aria-label="Open full size: Lakehouse: aggregating items before the join keeps one row per order">Open full size</a></figcaption>
             </figure>
@@ -141,21 +147,24 @@
 
         <article class="project-card project-wide">
           <div class="project-body">
+            <div>
             <div class="project-meta">Python · RAG · TF-IDF · MCP</div>
             <h3>Governed AI Foundry</h3>
             <p>An AI answer without a source does not help someone who has to justify a data rule. This assistant replies with the original passage, shows the file, lines and hash, and declines to answer when the source does not support a reply.</p>
-            <p class="project-result">The assistant only reads. It does not write, run SQL or decide on publication.</p>
-            <p class="project-limit"><strong>Limit:</strong> the public demo uses 8 fictional documents and has no language model. Across 30 assessed questions, it found the right document in 16 of the 20 with an answer and abstained in 6 of the 10 without one. The Azure AI Foundry integration was tested in a private pilot.</p>
             <div class="card-actions">
               <a href="https://github.com/samuelmaia-analytics/governed-ai-foundry/blob/main/README.en.md">Code and demo</a>
+            </div>
+            </div>
+            <div>
+            <p class="project-result">The assistant only reads. It does not write, run SQL or decide on publication.</p>
+            <p class="project-limit"><strong>Limit:</strong> the public demo uses 8 fictional documents and has no language model. Across 30 assessed questions, it found the right document in 16 of the 20 with an answer and abstained in 6 of the 10 without one. The Azure AI Foundry integration was tested in a private pilot.</p>
             </div>
           </div>
           <div class="project-media">
             <figure class="diagram">
-              <p class="drag-hint">Drag the diagram sideways to see all of it.</p>
-              <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagram: Foundry: why the assistant answers, abstains or refuses">
-                <img class="anim" src="assets/diagramas/foundry-en.svg" width="960" height="842" loading="lazy" alt="A source enters the corpus only if it is approved, in an allowed folder, unchanged and free of personal data. Four questions go through the same checks. The first gets the citation. The second names a run that no document mentions, so the assistant abstains. The third contains a taxpayer number and is refused before the search. The fourth gets a citation that does not answer it, a known limit. Across 30 assessed questions, the right document came first in 16 of the 20 with an answer, and the assistant abstained in 6 of the 10 without one. The Publication Gate decides without the assistant." />
-                <img class="still" src="assets/diagramas/foundry-en-parado.svg" width="960" height="842" loading="lazy" alt="A source enters the corpus only if it is approved, in an allowed folder, unchanged and free of personal data. Four questions go through the same checks. The first gets the citation. The second names a run that no document mentions, so the assistant abstains. The third contains a taxpayer number and is refused before the search. The fourth gets a citation that does not answer it, a known limit. Across 30 assessed questions, the right document came first in 16 of the 20 with an answer, and the assistant abstained in 6 of the 10 without one. The Publication Gate decides without the assistant." />
+              <div class="diagram-view">
+                <picture class="anim"><source media="(max-width:620px)" srcset="assets/diagramas/foundry-en-celular.svg" width="420" height="1367" /><img src="assets/diagramas/foundry-en.svg" width="1280" height="760" loading="lazy" alt="A document only enters the base if it is approved, in an allowed folder, unchanged and free of personal data. Every question goes through four checks. The assistant answers with the source, abstains or refuses. Sometimes it cites a passage that does not answer, a known limit. In 30 questions, the right document came first in 16 of the 20 with an answer, and it abstained in 6 of the 10 without one." /></picture>
+                <picture class="still"><source media="(max-width:620px)" srcset="assets/diagramas/foundry-en-parado-celular.svg" width="420" height="1367" /><img src="assets/diagramas/foundry-en-parado.svg" width="1280" height="760" loading="lazy" alt="A document only enters the base if it is approved, in an allowed folder, unchanged and free of personal data. Every question goes through four checks. The assistant answers with the source, abstains or refuses. Sometimes it cites a passage that does not answer, a known limit. In 30 questions, the right document came first in 16 of the 20 with an answer, and it abstained in 6 of the 10 without one." /></picture>
               </div>
               <figcaption><label><input type="checkbox" class="diagram-pause" /> Pause the animation</label><a href="assets/diagramas/foundry-en.svg" aria-label="Open full size: Foundry: why the assistant answers, abstains or refuses">Open full size</a></figcaption>
             </figure>

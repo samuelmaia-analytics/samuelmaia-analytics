@@ -232,32 +232,27 @@ a:focus-visible,summary:focus-visible,.evidence-wrap:focus-visible{outline:3px s
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 /* Diagramas dos projetos */
-.project-wide{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1fr);margin-bottom:22px}
-.project-wide .project-media{padding:18px;background:none;border-left:1px solid var(--line)}
+.project-wide{margin-bottom:22px}
+.project-wide .project-body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.project-wide .project-media{padding:18px;background:none;border-top:1px solid var(--line)}
 .project-wide .app-preview{margin-top:18px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .project-wide .app-preview img{aspect-ratio:3.3/1;object-fit:cover;object-position:top}
 .diagram{margin:0}
-.diagram-scroll img{display:block;width:100%;height:auto}
-.diagram-scroll:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:12px}
-.diagram .still,.diagram:has(.diagram-pause:checked) .anim{display:none}
-.diagram:has(.diagram-pause:checked) .still{display:block}
+.diagram-view picture,.diagram-view img{display:block;width:100%;height:auto}
+.diagram .diagram-view .still,.diagram:has(.diagram-pause:checked) .diagram-view .anim{display:none}
+.diagram:has(.diagram-pause:checked) .diagram-view .still{display:block}
 .diagram-pause{width:18px;height:18px;margin:0;accent-color:var(--accent)}
 .diagram-pause:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .diagram figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px;margin-top:12px;font-size:.88rem;color:var(--muted)}
 .diagram label{display:inline-flex;align-items:center;gap:10px;line-height:28px;cursor:pointer}
 .diagram figcaption a{color:var(--accent);font-weight:700;line-height:28px}
-.diagram .drag-hint{display:none;margin:0 0 10px;font-size:.88rem}
 @media(max-width:980px){
-  .project-wide{grid-template-columns:minmax(0,1fr)}
-  .project-wide .project-media{border-left:0;border-top:1px solid var(--line)}
+  .project-wide .project-body{grid-template-columns:minmax(0,1fr);gap:20px}
 }
 @media(max-width:620px){
   .project-wide .project-media{padding:14px}
-  .diagram-scroll{overflow-x:auto}
-  .diagram-scroll img{width:760px;max-width:none}
-  .diagram .drag-hint{display:block}
 }
-@media(prefers-reduced-motion:reduce){.diagram label,.diagram .anim{display:none}.diagram .still{display:block}}
+@media(prefers-reduced-motion:reduce){.diagram label,.diagram .diagram-view .anim{display:none}.diagram .diagram-view .still{display:block}}
 
 /* Página mais curta */
 .earlier-jobs{border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.025)}

@@ -6,7 +6,7 @@ Projetos pessoais, independentes da Avanade e de seus clientes. Resultados, data
 
 ## Em destaque
 
-1. **[Governed Analytics Platform (GAP)](https://github.com/samuelmaia-analytics/governed-analytics-platform-public):** registra por que um dado foi aprovado, precisa de revisão ou foi bloqueado antes de chegar ao relatório. Roda localmente, e refiz os totais no Snowflake e no Microsoft Fabric com dados públicos reais. [Aplicativo](https://governed-analytics-platform.streamlit.app/).
+1. **[Governed Analytics Platform (GAP)](https://github.com/samuelmaia-analytics/governed-analytics-platform-public):** registra por que um dado foi bloqueado, liberado com alerta ou liberado antes de chegar ao relatório. Roda localmente, e refiz os totais no Snowflake e no Microsoft Fabric com dados públicos reais. [Aplicativo](https://governed-analytics-platform.streamlit.app/).
 2. **[Azure Databricks Governed Lakehouse](https://github.com/samuelmaia-analytics/azure-databricks-governed-lakehouse):** separa pedidos e itens em fatos distintos para que um join não multiplique linhas. A base completa foi reconciliada localmente; no Databricks, o pipeline rodou com dados sintéticos.
 3. **[Governed AI Foundry](https://github.com/samuelmaia-analytics/governed-ai-foundry):** assistente que cita o trecho usado na resposta e se abstém quando não há evidência. A demonstração pública roda offline, com 8 documentos fictícios e 30 perguntas avaliadas.
 
