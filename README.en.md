@@ -25,6 +25,7 @@ Inconsistent data can reach a report and nobody knows why. In the GAP, contracts
 
 - **Failures:** I added 50 defects on purpose to a file. The pipeline set the 50 rows aside in quarantine and processed the rest.
 - **Cloud:** on December 30, 2026, I repeated the calculations in Snowflake and Microsoft Fabric with 99,441 real, public Olist orders. The totals matched those of the project.
+- **Decision:** one failed check blocks, even with a high average score. The cost is stopping more often.
 - **Limit:** it was one run on each platform. The pipeline runs locally, and Azure and AWS are reference architectures.
 
 `Python` `SQL` `dbt` `DuckDB` `PostgreSQL` `Streamlit` · [Open the app](https://governed-analytics-platform.streamlit.app/)
@@ -34,6 +35,7 @@ Inconsistent data can reach a report and nobody knows why. In the GAP, contracts
 A join without a defined grain multiplies rows and distorts the analysis without raising an error. I split orders and items into separate facts and aggregated the items before the join.
 
 - **Counts:** in the full public Instacart dataset, 33,819,106 product occurrences were reconciled with no lost or multiplied rows.
+- **Decision:** a repeated item stops the run instead of being removed silently. The cost is investigating before publishing.
 - **Limit:** the full dataset ran only locally. On Databricks, the runs were manual, with synthetic data.
 
 `PySpark` `Delta Lake` `Databricks` `pytest` `Playwright`
@@ -43,6 +45,7 @@ A join without a defined grain multiplies rows and distorts the analysis without
 An AI answer without a source does not help someone who has to justify a data rule. This assistant cites the file, the lines and the hash of the passage it used, and declines to answer when the source does not support a reply.
 
 - **Safety:** it only reads. It does not run SQL, write or publish.
+- **Decision:** I used term search, which runs offline and can be verified. The cost is missing questions written in other words.
 - **Limit:** the public demo uses 8 fictional documents and has no language model. Across 30 assessed questions, it found the right document in 16 of the 20 with an answer and abstained in 6 of the 10 without one. I tested the integration with Azure AI Foundry and Microsoft Entra ID in a private pilot.
 
 `Python` `RAG` `TF-IDF` `MCP`
